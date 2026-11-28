@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-11-28T08:41:00+09:00",
-  "updatedAtLabel": "2026-11-28 08:41 (KST)",
+  "updatedAt": "2026-11-29T08:45:00+09:00",
+  "updatedAtLabel": "2026-11-29 08:45 (KST)",
   "source": {
-    "youtube": "YouTube 공개 채널·영상 페이지 직접 확인 (실측, 2026-11-28 08:41 KST)",
-    "website": "Google Analytics 4 탐색 보고서 직접 확인 (정시한입 G-MZ5B4J0HXY · 수시한입 G-S9MYLSQM1V, 11/21~11/28 조회 · 실측 11/21~11/27, 보고 시간대 GMT+9)"
+    "youtube": "YouTube 공개 채널·영상 페이지 직접 확인 (실측, 2026-11-29 08:36~08:45 KST)",
+    "website": "Google Analytics 4 탐색 보고서 직접 확인 (정시한입 G-MZ5B4J0HXY · 수시한입 G-S9MYLSQM1V, 11/21~11/29 조회 · 실측 11/21~11/28, 보고 시간대 GMT+9)"
   },
   "summary": {
     "websiteVisitors": 50,
-    "pageviews": 120,
-    "websitePeriodLabel": "11/21~11/28",
-    "youtubeViews": 35936,
-    "subscribers": 12,
-    "videoCount": 36,
-    "likes": 63,
+    "pageviews": 126,
+    "websitePeriodLabel": "11/21~11/29",
+    "youtubeViews": 41857,
+    "subscribers": 15,
+    "videoCount": 42,
+    "likes": 72,
     "status": {
       "website": "live",
       "youtube": "live"
     },
-    "websiteNote": "GA4 실측 11/21~11/27(대한민국 시간) · 두 사이트 단순 합계라 같은 사람이 양쪽을 방문하면 두 번 집계됩니다. 11/28(당일)은 아직 집계 전이고, 해외 데이터센터(미국 22명 등) 접속이 상당수 포함되어 있습니다.",
+    "websiteNote": "GA4 실측 11/21~11/28(대한민국 시간) · 두 사이트 단순 합계라 같은 사람이 양쪽을 방문하면 두 번 집계됩니다. 11/29(당일)은 아직 집계 전이고, 해외 데이터센터(미국 등) 접속이 상당수 포함되어 있습니다.",
     "youtubeNote": "공개 영상 조회수 합계 기준입니다. YouTube Studio의 채널 총 조회수와는 다를 수 있습니다.",
-    "subscribersNote": "YouTube 공개 채널에 표시되는 구독자 수입니다(정시한입 6명 · 수시한입 6명)."
+    "subscribersNote": "YouTube 공개 채널에 표시되는 구독자 수입니다(정시한입 9명 · 수시한입 6명)."
   },
   "jeongsihanip": {
     "name": "정시한입",
@@ -31,13 +31,13 @@
       "universityCount": 196,
       "status": "live",
       "statusLabel": "GA4 실측",
-      "source": "GA4 G-MZ5B4J0HXY · 11/21~11/28",
+      "source": "GA4 G-MZ5B4J0HXY · 11/21~11/29",
       "visitors": 23,
-      "pageviews": 73,
-      "periodLabel": "2026-11-21 ~ 2026-11-28 (KST)",
-      "latestDate": "11-27",
-      "pendingDate": "11-28",
-      "pendingNote": "11/28(당일)은 11-28 08:41 기준 아직 GA4에 집계된 데이터가 없습니다. 오늘 방문분은 집계 지연으로 다음 갱신에 반영됩니다.",
+      "pageviews": 76,
+      "periodLabel": "2026-11-21 ~ 2026-11-29 (KST)",
+      "latestDate": "11-28",
+      "pendingDate": "11-29",
+      "pendingNote": "11/29(당일)은 11-29 08:45 기준 아직 GA4에 집계된 데이터가 없습니다. 오늘 방문분은 집계 지연으로 다음 갱신에 반영됩니다.",
       "daily": [
         {
           "date": "11-21",
@@ -73,13 +73,18 @@
           "date": "11-27",
           "visitors": 2,
           "pageviews": 5
+        },
+        {
+          "date": "11-28",
+          "visitors": 1,
+          "pageviews": 3
         }
       ],
       "trafficSources": [
         {
           "name": "직접 방문(Direct)",
           "users": 21,
-          "pageviews": 54,
+          "pageviews": 57,
           "value": 91
         },
         {
@@ -107,6 +112,16 @@
           "views": 1
         },
         {
+          "path": "/u/ajou.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/dankook.html",
+          "users": 1,
+          "views": 1
+        },
+        {
           "path": "/u/dongguk.html",
           "users": 1,
           "views": 1
@@ -122,18 +137,23 @@
           "views": 1
         },
         {
+          "path": "/u/kookmin.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/sejong.html",
+          "users": 1,
+          "views": 1
+        },
+        {
           "path": "/u/sookmyung.html",
           "users": 1,
           "views": 1
         },
         {
-          "path": "/u/kookmin.html",
-          "users": 0,
-          "views": 1
-        },
-        {
           "path": "/u/ssu.html",
-          "users": 0,
+          "users": 1,
           "views": 1
         }
       ],
@@ -143,16 +163,49 @@
     "youtube": {
       "channelId": "UCUfpBD3chWMgcEVjq2rKpww",
       "url": "https://www.youtube.com/@jeongsihanip",
-      "subscribers": 6,
+      "subscribers": 9,
       "subscribersStatus": "public",
-      "totalViews": 21252,
-      "likes": 51,
-      "videoCount": 18,
+      "totalViews": 25122,
+      "likes": 58,
+      "videoCount": 21,
       "schedule": "매일 15:00 · 19:00 · 22:00 (하루 3편)",
-      "nextUp": "오늘 15:00 업로드 예정 (11-28 08:41 기준 미게시)",
-      "checkedAt": "2026-11-28T08:41:00+09:00",
+      "nextUp": "오늘 15:00 업로드 예정 (11-29 08:45 기준 미게시)",
+      "checkedAt": "2026-11-29T08:45:00+09:00",
       "viewsNote": "영상 페이지 '조회수' 실측값 기준.",
       "videos": [
+        {
+          "id": "zwCQ75CIdyI",
+          "title": "아주대 2027 정시 총정리 | 734명·다군 580·첨단학과 개편",
+          "shortTitle": "아주대",
+          "publishedAt": "2026-11-28T22:07+09:00",
+          "publishedLabel": "11월 28일 22:07",
+          "url": "https://www.youtube.com/shorts/zwCQ75CIdyI",
+          "durationSec": 48,
+          "views": 1099,
+          "likes": 1
+        },
+        {
+          "id": "ABt84F1C2K4",
+          "title": "단국대 2027 정시 총정리 | 1,777명·수능 100%·AI건축융합학과 신설",
+          "shortTitle": "단국대",
+          "publishedAt": "2026-11-28T19:01+09:00",
+          "publishedLabel": "11월 28일 19:01",
+          "url": "https://www.youtube.com/shorts/ABt84F1C2K4",
+          "durationSec": 48,
+          "views": 1008,
+          "likes": 0
+        },
+        {
+          "id": "y8yeil2o2qc",
+          "title": "세종대 2027 정시 총정리 | 1,119명·수능 100%·실기 전형 개편",
+          "shortTitle": "세종대",
+          "publishedAt": "2026-11-28T14:50+09:00",
+          "publishedLabel": "11월 28일 14:50",
+          "url": "https://www.youtube.com/shorts/y8yeil2o2qc",
+          "durationSec": 48,
+          "views": 885,
+          "likes": 1
+        },
         {
           "id": "3lQnP53OZn4",
           "title": "숭실대 2027 정시 총정리 | 1,420명·수능 100%·지능전자공학부 신설",
@@ -161,7 +214,7 @@
           "publishedAt": "2026-11-27T22:03+09:00",
           "publishedLabel": "11월 27일 22:03",
           "durationSec": 45,
-          "views": 1010,
+          "views": 1063,
           "likes": 2
         },
         {
@@ -172,7 +225,7 @@
           "publishedAt": "2026-11-27T19:08+09:00",
           "publishedLabel": "11월 27일 19:08",
           "durationSec": 48,
-          "views": 430,
+          "views": 479,
           "likes": 0
         },
         {
@@ -183,7 +236,7 @@
           "publishedAt": "2026-11-27T15:09+09:00",
           "publishedLabel": "11월 27일 15:09",
           "durationSec": 48,
-          "views": 455,
+          "views": 571,
           "likes": 4
         },
         {
@@ -194,8 +247,8 @@
           "publishedAt": "2026-11-26T22:00+09:00",
           "publishedLabel": "11월 26일 22:00",
           "durationSec": 48,
-          "views": 595,
-          "likes": 2
+          "views": 643,
+          "likes": 3
         },
         {
           "id": "p43zabgaBx8",
@@ -205,7 +258,7 @@
           "publishedAt": "2026-11-26T18:59+09:00",
           "publishedLabel": "11월 26일 18:59",
           "durationSec": 48,
-          "views": 595,
+          "views": 617,
           "likes": 2
         },
         {
@@ -216,7 +269,7 @@
           "publishedAt": "2026-11-26T15:15+09:00",
           "publishedLabel": "11월 26일 15:15",
           "durationSec": 48,
-          "views": 930,
+          "views": 963,
           "likes": 1
         },
         {
@@ -227,8 +280,8 @@
           "publishedAt": "2026-11-25T22:10+09:00",
           "publishedLabel": "11월 25일 22:10",
           "durationSec": 45,
-          "views": 1319,
-          "likes": 4
+          "views": 1369,
+          "likes": 5
         },
         {
           "id": "G8OCmoTH2G4",
@@ -238,7 +291,7 @@
           "publishedAt": "2026-11-25T18:46+09:00",
           "publishedLabel": "11월 25일 18:46",
           "durationSec": 47,
-          "views": 1249,
+          "views": 1271,
           "likes": 4
         },
         {
@@ -249,8 +302,8 @@
           "publishedAt": "2026-11-25T14:55+09:00",
           "publishedLabel": "11월 25일 14:55",
           "durationSec": 48,
-          "views": 1199,
-          "likes": 2
+          "views": 1309,
+          "likes": 3
         },
         {
           "id": "ZHU2ymHQEMs",
@@ -260,7 +313,7 @@
           "publishedAt": "2026-11-24T14:54+09:00",
           "publishedLabel": "11월 24일 14:54",
           "durationSec": 46,
-          "views": 1380,
+          "views": 1464,
           "likes": 4
         },
         {
@@ -271,7 +324,7 @@
           "publishedAt": "2026-11-23T18:50+09:00",
           "publishedLabel": "11월 23일 18:50",
           "durationSec": 44,
-          "views": 1725,
+          "views": 1809,
           "likes": 6
         },
         {
@@ -282,8 +335,8 @@
           "publishedAt": "2026-11-23T14:44+09:00",
           "publishedLabel": "11월 23일 14:44",
           "durationSec": 48,
-          "views": 1460,
-          "likes": 2
+          "views": 1540,
+          "likes": 4
         },
         {
           "id": "VkD-XGPpDlM",
@@ -293,7 +346,7 @@
           "publishedAt": "2026-11-22T21:55+09:00",
           "publishedLabel": "11월 22일 21:55",
           "durationSec": 47,
-          "views": 1379,
+          "views": 1394,
           "likes": 3
         },
         {
@@ -304,7 +357,7 @@
           "publishedAt": "2026-11-22T18:56+09:00",
           "publishedLabel": "11월 22일 18:56",
           "durationSec": 47,
-          "views": 1286,
+          "views": 1317,
           "likes": 1
         },
         {
@@ -315,7 +368,7 @@
           "publishedAt": "2026-11-22T14:55+09:00",
           "publishedLabel": "11월 22일 14:55",
           "durationSec": 43,
-          "views": 1392,
+          "views": 1430,
           "likes": 2
         },
         {
@@ -326,7 +379,7 @@
           "publishedAt": "2026-11-21T20:48:59+09:00",
           "publishedLabel": "11월 21일 20:48",
           "durationSec": 44,
-          "views": 1450,
+          "views": 1455,
           "likes": 3
         },
         {
@@ -337,7 +390,7 @@
           "publishedAt": "2026-11-21T18:02:53+09:00",
           "publishedLabel": "11월 21일 18:02",
           "durationSec": 48,
-          "views": 1789,
+          "views": 1807,
           "likes": 5
         },
         {
@@ -348,7 +401,7 @@
           "publishedAt": "2026-11-21T15:11:31+09:00",
           "publishedLabel": "11월 21일 15:11",
           "durationSec": 45,
-          "views": 1609,
+          "views": 1629,
           "likes": 4
         }
       ]
@@ -364,13 +417,13 @@
       "universityCount": 196,
       "status": "live",
       "statusLabel": "GA4 실측",
-      "source": "GA4 G-S9MYLSQM1V · 11/21~11/28",
+      "source": "GA4 G-S9MYLSQM1V · 11/21~11/29",
       "visitors": 27,
-      "pageviews": 47,
-      "periodLabel": "2026-11-21 ~ 2026-11-28 (KST)",
-      "latestDate": "11-27",
-      "pendingDate": "11-28",
-      "pendingNote": "11/28(당일)은 11-28 08:41 기준 아직 GA4에 집계된 데이터가 없습니다. 오늘 방문분은 집계 지연으로 다음 갱신에 반영됩니다.",
+      "pageviews": 50,
+      "periodLabel": "2026-11-21 ~ 2026-11-29 (KST)",
+      "latestDate": "11-28",
+      "pendingDate": "11-29",
+      "pendingNote": "11/29(당일)은 11-29 08:45 기준 아직 GA4에 집계된 데이터가 없습니다. 오늘 방문분은 집계 지연으로 다음 갱신에 반영됩니다.",
       "daily": [
         {
           "date": "11-21",
@@ -406,13 +459,18 @@
           "date": "11-27",
           "visitors": 1,
           "pageviews": 3
+        },
+        {
+          "date": "11-28",
+          "visitors": 1,
+          "pageviews": 3
         }
       ],
       "trafficSources": [
         {
           "name": "직접 방문(Direct)",
           "users": 25,
-          "pageviews": 44,
+          "pageviews": 47,
           "value": 93
         },
         {
@@ -435,17 +493,42 @@
           "views": 38
         },
         {
-          "path": "/u/dongguk.html",
-          "users": 1,
-          "views": 1
-        },
-        {
           "path": "/u/ewha.html",
           "users": 1,
           "views": 3
         },
         {
+          "path": "/u/dankook.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/dongguk.html",
+          "users": 1,
+          "views": 1
+        },
+        {
           "path": "/u/hongik.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/kookmin.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/sejong.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/sookmyung.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/ssu.html",
           "users": 1,
           "views": 1
         },
@@ -458,16 +541,6 @@
           "path": "/u/hufs.html",
           "users": 0,
           "views": 1
-        },
-        {
-          "path": "/u/kookmin.html",
-          "users": 0,
-          "views": 1
-        },
-        {
-          "path": "/u/sookmyung.html",
-          "users": 0,
-          "views": 1
         }
       ],
       "topUniversities": [],
@@ -478,14 +551,47 @@
       "url": "https://www.youtube.com/@susihanip",
       "subscribers": 6,
       "subscribersStatus": "public",
-      "totalViews": 14684,
-      "likes": 12,
-      "videoCount": 18,
+      "totalViews": 16735,
+      "likes": 14,
+      "videoCount": 21,
       "schedule": "매일 15:00 · 19:00 · 22:00 (하루 3편)",
-      "nextUp": "오늘 15:00 업로드 예정 (11-28 08:41 기준 미게시)",
-      "checkedAt": "2026-11-28T08:41:00+09:00",
+      "nextUp": "오늘 15:00 업로드 예정 (11-29 08:45 기준 미게시)",
+      "checkedAt": "2026-11-29T08:45:00+09:00",
       "viewsNote": "영상 페이지 '조회수' 실측값 기준.",
       "videos": [
+        {
+          "id": "r7H8kclp3UU",
+          "title": "단국대 2027 수시 총정리 | 3,135명·논술 90%·지역의료인재 신설 46초",
+          "shortTitle": "단국대",
+          "publishedAt": "2026-11-28T22:14+09:00",
+          "publishedLabel": "11월 28일 22:14",
+          "url": "https://www.youtube.com/shorts/r7H8kclp3UU",
+          "durationSec": 47,
+          "views": 206,
+          "likes": 0
+        },
+        {
+          "id": "K00kF8CfJ4w",
+          "title": "세종대 2027 수시 총정리 | 1,857명·논술 2합5·세종인재 624명 45초",
+          "shortTitle": "세종대",
+          "publishedAt": "2026-11-28T19:01+09:00",
+          "publishedLabel": "11월 28일 19:01",
+          "url": "https://www.youtube.com/shorts/K00kF8CfJ4w",
+          "durationSec": 46,
+          "views": 258,
+          "likes": 0
+        },
+        {
+          "id": "vJJayhHF6xE",
+          "title": "숭실대 2027 수시 총정리 | 1,740명·수능최저 2합6·논술 248명 47초",
+          "shortTitle": "숭실대",
+          "publishedAt": "2026-11-28T14:54+09:00",
+          "publishedLabel": "11월 28일 14:54",
+          "url": "https://www.youtube.com/shorts/vJJayhHF6xE",
+          "durationSec": 48,
+          "views": 986,
+          "likes": 2
+        },
         {
           "id": "zpzBC4dohZs",
           "title": "국민대 2027 수시 총정리 | 2,109명·수능최저 2합6·논술 205명 47초",
@@ -494,7 +600,7 @@
           "publishedAt": "2026-11-27T21:57+09:00",
           "publishedLabel": "11월 27일 21:57",
           "durationSec": 48,
-          "views": 959,
+          "views": 978,
           "likes": 1
         },
         {
@@ -505,7 +611,7 @@
           "publishedAt": "2026-11-27T18:52+09:00",
           "publishedLabel": "11월 27일 18:52",
           "durationSec": 45,
-          "views": 691,
+          "views": 922,
           "likes": 0
         },
         {
@@ -516,7 +622,7 @@
           "publishedAt": "2026-11-27T14:55+09:00",
           "publishedLabel": "11월 27일 14:55",
           "durationSec": 45,
-          "views": 618,
+          "views": 690,
           "likes": 0
         },
         {
@@ -527,7 +633,7 @@
           "publishedAt": "2026-11-26T21:54+09:00",
           "publishedLabel": "11월 26일 21:54",
           "durationSec": 47,
-          "views": 308,
+          "views": 379,
           "likes": 1
         },
         {
@@ -538,7 +644,7 @@
           "publishedAt": "2026-11-26T19:03+09:00",
           "publishedLabel": "11월 26일 19:03",
           "durationSec": 49,
-          "views": 184,
+          "views": 206,
           "likes": 0
         },
         {
@@ -549,7 +655,7 @@
           "publishedAt": "2026-11-26T14:50+09:00",
           "publishedLabel": "11월 26일 14:50",
           "durationSec": 48,
-          "views": 320,
+          "views": 335,
           "likes": 0
         },
         {
@@ -560,7 +666,7 @@
           "publishedAt": "2026-11-25T21:50+09:00",
           "publishedLabel": "11월 25일 21:50",
           "durationSec": 44,
-          "views": 513,
+          "views": 524,
           "likes": 0
         },
         {
@@ -571,7 +677,7 @@
           "publishedAt": "2026-11-25T18:49+09:00",
           "publishedLabel": "11월 25일 18:49",
           "durationSec": 46,
-          "views": 397,
+          "views": 409,
           "likes": 0
         },
         {
@@ -582,7 +688,7 @@
           "publishedAt": "2026-11-25T14:58+09:00",
           "publishedLabel": "11월 25일 14:58",
           "durationSec": 48,
-          "views": 592,
+          "views": 612,
           "likes": 0
         },
         {
@@ -593,7 +699,7 @@
           "publishedAt": "2026-11-24T14:48+09:00",
           "publishedLabel": "11월 24일 14:48",
           "durationSec": 48,
-          "views": 1126,
+          "views": 1138,
           "likes": 1
         },
         {
@@ -604,7 +710,7 @@
           "publishedAt": "2026-11-23T19:01+09:00",
           "publishedLabel": "11월 23일 19:01",
           "durationSec": 47,
-          "views": 1293,
+          "views": 1301,
           "likes": 0
         },
         {
@@ -615,7 +721,7 @@
           "publishedAt": "2026-11-23T14:50+09:00",
           "publishedLabel": "11월 23일 14:50",
           "durationSec": 48,
-          "views": 1176,
+          "views": 1181,
           "likes": 3
         },
         {
@@ -626,7 +732,7 @@
           "publishedAt": "2026-11-22T21:49+09:00",
           "publishedLabel": "11월 22일 21:49",
           "durationSec": 47,
-          "views": 517,
+          "views": 525,
           "likes": 0
         },
         {
@@ -637,7 +743,7 @@
           "publishedAt": "2026-11-22T18:48+09:00",
           "publishedLabel": "11월 22일 18:48",
           "durationSec": 47,
-          "views": 1220,
+          "views": 1244,
           "likes": 1
         },
         {
@@ -648,7 +754,7 @@
           "publishedAt": "2026-11-22T14:47+09:00",
           "publishedLabel": "11월 22일 14:47",
           "durationSec": 47,
-          "views": 1453,
+          "views": 1472,
           "likes": 2
         },
         {
@@ -659,7 +765,7 @@
           "publishedAt": "2026-11-21T21:07:39+09:00",
           "publishedLabel": "11월 21일 21:07",
           "durationSec": 45,
-          "views": 611,
+          "views": 632,
           "likes": 1
         },
         {
@@ -670,7 +776,7 @@
           "publishedAt": "2026-11-21T20:16:36+09:00",
           "publishedLabel": "11월 21일 20:16",
           "durationSec": 45,
-          "views": 1344,
+          "views": 1352,
           "likes": 0
         },
         {
@@ -681,7 +787,7 @@
           "publishedAt": "2026-11-21T20:05:50+09:00",
           "publishedLabel": "11월 21일 20:05",
           "durationSec": 47,
-          "views": 1362,
+          "views": 1385,
           "likes": 2
         }
       ]
