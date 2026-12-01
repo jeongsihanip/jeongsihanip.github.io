@@ -753,19 +753,20 @@
   {
    "id": "duksung",
    "name": "덕성여자대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울 도봉(쌍문)캠퍼스",
    "region": "서울",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 정원 내 484명 (가 159 · 나 225 · 다 100)",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
-   "summary": "수능 100% 중심 | 가·나·다군 모집",
-   "noticeUrl": "https://enter.duksung.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 484명 = 가 159(과학기술 84 · 약학 30 · 미래인재 45) · 나 225(글로벌융합 179 · 미술 23 · 체육 23) · 다 100(자유전공학부 신설) · 2026학년도 500명에서 16명 감소 (수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 13.(수) 소인 · 최초합격 2. 5.(금) 17:00",
+   "summary": "수능우수Ⅰ 수능 100% · 수능최저 미적용 | 국·수·영·탐(상위 1과목) 우수 영역 순 30·25·25·20 | 약학과만 국25·수30·영20·탐(2과목 평균)25 + 과탐 2과목 최대 5점 가산 | 2027 다군 자유전공학부 100명 신설(수능 90+교과 10) · 미술실기 38→23명",
+   "noticeUrl": "https://enter.duksung.ac.kr/mojib/?m_type=JEONGSI&m_year=2027",
+   "pdfUrl": "https://enter.duksung.ac.kr/upload_data/mojib/20260901130207_80.pdf",
+   "shortsUrl": "https://youtube.com/shorts/0GNbwSX9Uls",
+   "updated": "2026-12-01"
   },
   {
    "id": "dongduk",
