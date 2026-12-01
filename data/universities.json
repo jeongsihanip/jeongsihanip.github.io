@@ -735,19 +735,20 @@
   {
    "id": "swu",
    "name": "서울여자대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울(노원)캠퍼스",
    "region": "서울",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 정원 내 728명 (가 277 · 나 190 · 다 261)",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
-   "summary": "수능 100% 중심 | 가·나·다군 모집",
-   "noticeUrl": "https://admission.swu.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 728명 = 수능 100% 655 + 수능60·실기40 73 (가 277 · 나 190 · 다 261, 수시 이월 전) · 2026학년도 687명에서 41명 증가",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 13.(수) 10:00 · 최초합격 2. 5.(금) 18:00",
+   "summary": "수능 100%·수능최저 미적용 | 국·수·영·탐(상위 1과목) 우수 영역 순 35·30·20·15(400점) | 실기 5개 모집단위는 상위 3개 40·40·20 + 실기 40 | 2027 인공지능전공 신설·자유전공학부 개편",
+   "noticeUrl": "https://admission.swu.ac.kr/bbs/board.php?bo_table=flashpaper&wr_id=27980",
+   "pdfUrl": "https://admission.swu.ac.kr/data_new/file/flashpaper/3530441950_vimZJ93T_b7bd7713570c40d663da7d481355ea8dee5dc6ab.pdf",
+   "shortsUrl": "https://youtube.com/shorts/UuRY_Y7_DoQ",
+   "updated": "2026-12-01"
   },
   {
    "id": "duksung",
