@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "channel": {
   "name": "정시한입",
   "handle": "@jeongsihanip",
@@ -717,19 +717,20 @@
   {
    "id": "sungshin",
    "name": "성신여자대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울 수정·운정그린캠퍼스",
    "region": "서울",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 정원 내 751명 (가 420 · 나 295 · 다 36)",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
-   "summary": "수능 100% 중심 | 가군 420명 비중 큼",
-   "noticeUrl": "https://ipsi.sungshin.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 721명 = 가 411(전공 227·자유전공 184) · 나 274(전공 203·첨단분야전공 71) · 다 36(디자인과) (수시 이월 전) · 정원 외 113명 포함 정시 834명",
+   "schedule": "2027. 1. 4.(월) 11:00 ~ 1. 7.(목) 18:00 · 서류 1. 8.(금) 18:00 · 합격 2. 5.(금) 10:00 · 등록 2. 10.~2. 12. 16:00",
+   "summary": "수능 100%·수능최저 미적용 | 자유전공 국·수 30·30 / 첨단·자연 20·30·20·30 / AI융합 10·35·30·25 | 영어 100~0·과탐 10% 가산 | 2027 실기위주 전형 신설·정원 내 620→721명",
+   "noticeUrl": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=dataroom&bltn_seq=36370&ctg_cd=all&keyword=&mode=view&page=1&skey=",
+   "pdfUrl": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=dataroom&file_seq=2951",
+   "shortsUrl": "https://youtube.com/shorts/FsQU0G62UN8",
+   "updated": "2026-12-01"
   },
   {
    "id": "swu",
