@@ -841,19 +841,20 @@
   {
    "id": "hansung",
    "name": "한성대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울 성북(삼선교)캠퍼스",
    "region": "서울",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 정원 내 507명 (가 247 · 나 75 · 다 173 + 실기 12)",
-   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00",
-   "summary": "수능 100% | 야간 모집단위 병행 | 상상력인재학부 다군 이동",
-   "noticeUrl": "https://enter.hansung.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 507명 = 가 247(IT공과대학 147 · 크리에이티브인문 41 · 미래융합사회과학 40 · AI패션 15 · AI융합디자인 4) · 나 75(AI응용 30 · 융합보안 20 · 미래모빌리티 15 · AI기계로봇 10 신설) · 다 185(수능 173 · 실기 12) (수시 이월 전) · 2026학년도 521명에서 14명 감소",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 8.(금) 17:00 · 최초합격 2. 5.(금) 14:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(1,000점)·수능최저 미적용 | 인문·사회·디자인 국35·수25 / 공학 수35·국25 / 상상력인재 40·30·20·10 / 야간 상위 2개 영역 40씩+영어 20 / 예술학부 국·수 택1 40 | 2027 AI학부 개편·야간 4개 학부 폐지·상상력인재 나군→다군",
+   "noticeUrl": "https://enter.hansung.ac.kr/?m1=menu07%25&m2=board_detail%25&id=231942%25&name=sub04%25&board=entrance_helper%2Fnotice%25",
+   "pdfUrl": "https://enter.hansung.ac.kr/api/file/get?path=board%2F%2F42e79388-eb55-44db-9d8c-51180061a18c.pdf&ignoreDestFilename=1",
+   "shortsUrl": "https://youtube.com/shorts/-W_BUyxTOxk",
+   "updated": "2026-12-02"
   },
   {
    "id": "skuniv",
