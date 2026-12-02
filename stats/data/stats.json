@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-02T08:45:00+09:00",
-  "updatedAtLabel": "2026-12-02 08:45 (KST)",
+  "updatedAt": "2026-12-03T08:47:00+09:00",
+  "updatedAtLabel": "2026-12-03 08:47 (KST)",
   "source": {
-    "youtube": "YouTube 공개 채널·영상 페이지 직접 확인 (실측, 2026-12-02 08:36~08:38 KST)",
-    "website": "Google Analytics 4 탐색 보고서 직접 확인 (정시한입 G-MZ5B4J0HXY · 수시한입 G-S9MYLSQM1V, 11/21~12/02 조회 · 실측 11/21~12/01, 보고 시간대 GMT+9)"
+    "youtube": "YouTube 공개 채널·영상 페이지 직접 확인 (실측, 2026-12-03 08:36~08:38 KST)",
+    "website": "Google Analytics 4 탐색 보고서 직접 확인 (정시한입 G-MZ5B4J0HXY · 수시한입 G-S9MYLSQM1V, 11/21~12/03 조회 · 실측 11/21~12/02, 보고 시간대 GMT+9)"
   },
   "summary": {
-    "websiteVisitors": 53,
-    "pageviews": 147,
-    "websitePeriodLabel": "11/21~12/02",
-    "youtubeViews": 52867,
+    "websiteVisitors": 55,
+    "pageviews": 153,
+    "websitePeriodLabel": "11/21~12/03",
+    "youtubeViews": 54285,
     "subscribers": 16,
-    "videoCount": 58,
-    "likes": 87,
+    "videoCount": 62,
+    "likes": 89,
     "status": {
       "website": "live",
       "youtube": "live"
     },
-    "websiteNote": "GA4 실측 11/21~12/01(대한민국 시간) · 두 사이트 단순 합계라 같은 사람이 양쪽을 방문하면 두 번 집계됩니다. 12/02(당일)은 아직 집계 전이고, 해외 데이터센터(미국 등) 접속이 일부 포함되어 있습니다.",
+    "websiteNote": "GA4 실측 11/21~12/02(대한민국 시간) · 두 사이트 단순 합계라 같은 사람이 양쪽을 방문하면 두 번 집계됩니다. 12/03(당일)은 아직 집계 전이고, 해외 데이터센터(미국 등) 접속이 일부 포함되어 있습니다.",
     "youtubeNote": "공개 영상 조회수 합계 기준입니다. YouTube Studio의 채널 총 조회수와는 다를 수 있습니다.",
     "subscribersNote": "YouTube 공개 채널에 표시되는 구독자 수입니다(정시한입 9명 · 수시한입 7명)."
   },
@@ -31,13 +31,13 @@
       "universityCount": 196,
       "status": "live",
       "statusLabel": "GA4 실측",
-      "source": "GA4 G-MZ5B4J0HXY · 11/21~12/02",
-      "visitors": 26,
-      "pageviews": 88,
-      "periodLabel": "2026-11-21 ~ 2026-12-02 (KST)",
-      "latestDate": "12-01",
-      "pendingDate": "12-02",
-      "pendingNote": "12/02(당일)은 12-02 08:45 기준 아직 GA4에 집계된 데이터가 없습니다. 오늘 방문분은 집계 지연으로 다음 갱신에 반영됩니다.",
+      "source": "GA4 G-MZ5B4J0HXY · 11/21~12/03",
+      "visitors": 27,
+      "pageviews": 91,
+      "periodLabel": "2026-11-21 ~ 2026-12-03 (KST)",
+      "latestDate": "12-02",
+      "pendingDate": "12-03",
+      "pendingNote": "12/03(당일)은 12-03 08:47 기준 아직 GA4에 집계된 데이터가 없습니다. 오늘 방문분은 집계 지연으로 다음 갱신에 반영됩니다.",
       "daily": [
         {
           "date": "11-21",
@@ -93,14 +93,19 @@
           "date": "12-01",
           "visitors": 2,
           "pageviews": 4
+        },
+        {
+          "date": "12-02",
+          "visitors": 2,
+          "pageviews": 3
         }
       ],
       "trafficSources": [
         {
           "name": "직접 방문(Direct)",
-          "users": 24,
-          "pageviews": 69,
-          "value": 92
+          "users": 25,
+          "pageviews": 72,
+          "value": 93
         },
         {
           "name": "YouTube 영상(Organic Video)",
@@ -118,8 +123,8 @@
       "topPages": [
         {
           "path": "/",
-          "users": 24,
-          "views": 69
+          "users": 25,
+          "views": 70
         },
         {
           "path": "/jeongsihanip/",
@@ -142,6 +147,11 @@
           "views": 1
         },
         {
+          "path": "/u/dongduk.html",
+          "users": 1,
+          "views": 1
+        },
+        {
           "path": "/u/dongguk.html",
           "users": 1,
           "views": 1
@@ -153,6 +163,11 @@
         },
         {
           "path": "/u/ewha.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/hansung.html",
           "users": 1,
           "views": 1
         },
@@ -225,155 +240,177 @@
       "url": "https://www.youtube.com/@jeongsihanip",
       "subscribers": 9,
       "subscribersStatus": "public",
-      "totalViews": 30148,
-      "likes": 63,
-      "videoCount": 29,
+      "totalViews": 30795,
+      "likes": 65,
+      "videoCount": 31,
       "schedule": "매일 15:00 · 19:00 · 22:00 (하루 3편)",
-      "nextUp": "오늘 15:00 업로드 예정 (12-02 08:38 기준 미게시)",
-      "checkedAt": "2026-12-02T08:38:00+09:00",
+      "nextUp": "오늘 15:00 업로드 예정 (12-03 08:36 기준 미게시)",
+      "checkedAt": "2026-12-03T08:36:00+09:00",
       "viewsNote": "영상 페이지 '조회수' 실측값 기준.",
       "videos": [
+        {
+          "id": "-W_BUyxTOxk",
+          "title": "한성대 2027 정시 총정리 | 507명·상상력인재 다군 이동·야간 반영 변경",
+          "shortTitle": "한성대",
+          "publishedAt": "2026-12-02T19:00:58+09:00",
+          "publishedLabel": "12월 2일 19:00",
+          "url": "https://www.youtube.com/shorts/-W_BUyxTOxk",
+          "durationSec": 48,
+          "views": 40,
+          "likes": 0
+        },
+        {
+          "id": "IPa6IDpeTGU",
+          "title": "동덕여대 2027 정시 총정리 | 476명·자율전공 93·약학 20",
+          "shortTitle": "동덕여대",
+          "publishedAt": "2026-12-02T14:54:38+09:00",
+          "publishedLabel": "12월 2일 14:54",
+          "url": "https://www.youtube.com/shorts/IPa6IDpeTGU",
+          "durationSec": 48,
+          "views": 86,
+          "likes": 0
+        },
         {
           "id": "0GNbwSX9Uls",
           "title": "덕성여대 2027 정시 총정리 | 484명·다군 자유전공 100명 신설",
           "shortTitle": "덕성여대",
-          "publishedAt": "2026-12-01T22:10+09:00",
+          "publishedAt": "2026-12-01T22:10:32+09:00",
           "publishedLabel": "12월 1일 22:10",
           "url": "https://www.youtube.com/shorts/0GNbwSX9Uls",
           "durationSec": 48,
-          "views": 343,
+          "views": 351,
           "likes": 0
         },
         {
           "id": "UuRY_Y7_DoQ",
           "title": "서울여대 2027 정시 총정리 | 728명·자유전공 145·탐구 1과목",
           "shortTitle": "서울여대",
-          "publishedAt": "2026-12-01T19:17+09:00",
+          "publishedAt": "2026-12-01T19:17:14+09:00",
           "publishedLabel": "12월 1일 19:17",
           "url": "https://www.youtube.com/shorts/UuRY_Y7_DoQ",
           "durationSec": 48,
-          "views": 223,
+          "views": 260,
           "likes": 1
         },
         {
           "id": "FsQU0G62UN8",
           "title": "성신여대 2027 정시 총정리 | 721명·자유전공 184·실기위주 신설",
           "shortTitle": "성신여대",
-          "publishedAt": "2026-12-01T14:56+09:00",
+          "publishedAt": "2026-12-01T14:56:45+09:00",
           "publishedLabel": "12월 1일 14:56",
           "url": "https://www.youtube.com/shorts/FsQU0G62UN8",
           "durationSec": 47,
-          "views": 129,
+          "views": 133,
           "likes": 0
         },
         {
           "id": "6Q1DQFEsGQQ",
           "title": "가톨릭대 2027 정시 총정리 | 634명·나군 자유전공 166·무전공 484",
           "shortTitle": "가톨릭대",
-          "publishedAt": "2026-11-30T19:17+09:00",
+          "publishedAt": "2026-11-30T19:17:13+09:00",
           "publishedLabel": "11월 30일 19:17",
           "url": "https://www.youtube.com/shorts/6Q1DQFEsGQQ",
           "durationSec": 46,
-          "views": 153,
+          "views": 165,
           "likes": 0
         },
         {
           "id": "SSoewLy6eHE",
           "title": "상명대 2027 정시 총정리 | 979명·서울 나군 489·천안 490",
           "shortTitle": "상명대",
-          "publishedAt": "2026-11-30T15:05+09:00",
+          "publishedAt": "2026-11-30T15:05:59+09:00",
           "publishedLabel": "11월 30일 15:05",
           "url": "https://www.youtube.com/shorts/SSoewLy6eHE",
           "durationSec": 47,
-          "views": 177,
+          "views": 197,
           "likes": 0
         },
         {
           "id": "0DmB4pfHrzw",
           "title": "명지대 2027 정시 총정리 | 879명·가군 390 광역·백분위 반영",
           "shortTitle": "명지대",
-          "publishedAt": "2026-11-29T21:56+09:00",
+          "publishedAt": "2026-11-29T21:56:23+09:00",
           "publishedLabel": "11월 29일 21:56",
           "url": "https://www.youtube.com/shorts/0DmB4pfHrzw",
           "durationSec": 48,
-          "views": 685,
+          "views": 695,
           "likes": 0
         },
         {
           "id": "MvbZWR1Q1-k",
           "title": "광운대 2027 정시 총정리 | 779명·다군 425·자율전공 403",
           "shortTitle": "광운대",
-          "publishedAt": "2026-11-29T19:00+09:00",
+          "publishedAt": "2026-11-29T19:00:41+09:00",
           "publishedLabel": "11월 29일 19:00",
           "url": "https://www.youtube.com/shorts/MvbZWR1Q1-k",
           "durationSec": 48,
-          "views": 607,
+          "views": 621,
           "likes": 0
         },
         {
           "id": "6A6sVFy35F4",
           "title": "인하대 2027 정시 총정리 | 1,320명·광역화 543명·다군 304",
           "shortTitle": "인하대",
-          "publishedAt": "2026-11-29T15:10+09:00",
+          "publishedAt": "2026-11-29T15:10:37+09:00",
           "publishedLabel": "11월 29일 15:10",
           "url": "https://www.youtube.com/shorts/6A6sVFy35F4",
           "durationSec": 44,
-          "views": 671,
+          "views": 680,
           "likes": 1
         },
         {
           "id": "zwCQ75CIdyI",
           "title": "아주대 2027 정시 총정리 | 734명·다군 580·첨단학과 개편",
           "shortTitle": "아주대",
-          "publishedAt": "2026-11-28T22:07+09:00",
+          "publishedAt": "2026-11-28T22:07:59+09:00",
           "publishedLabel": "11월 28일 22:07",
           "url": "https://www.youtube.com/shorts/zwCQ75CIdyI",
           "durationSec": 48,
-          "views": 1226,
+          "views": 1240,
           "likes": 1
         },
         {
           "id": "ABt84F1C2K4",
           "title": "단국대 2027 정시 총정리 | 1,777명·수능 100%·AI건축융합학과 신설",
           "shortTitle": "단국대",
-          "publishedAt": "2026-11-28T19:01+09:00",
+          "publishedAt": "2026-11-28T19:01:58+09:00",
           "publishedLabel": "11월 28일 19:01",
           "url": "https://www.youtube.com/shorts/ABt84F1C2K4",
           "durationSec": 48,
-          "views": 1072,
+          "views": 1093,
           "likes": 0
         },
         {
           "id": "y8yeil2o2qc",
           "title": "세종대 2027 정시 총정리 | 1,119명·수능 100%·실기 전형 개편",
           "shortTitle": "세종대",
-          "publishedAt": "2026-11-28T14:50+09:00",
+          "publishedAt": "2026-11-28T14:50:06+09:00",
           "publishedLabel": "11월 28일 14:50",
           "url": "https://www.youtube.com/shorts/y8yeil2o2qc",
           "durationSec": 48,
-          "views": 1113,
+          "views": 1132,
           "likes": 2
         },
         {
           "id": "3lQnP53OZn4",
           "title": "숭실대 2027 정시 총정리 | 1,420명·수능 100%·지능전자공학부 신설",
           "shortTitle": "숭실대",
-          "publishedAt": "2026-11-27T22:03+09:00",
+          "publishedAt": "2026-11-27T22:03:53+09:00",
           "publishedLabel": "11월 27일 22:03",
           "url": "https://www.youtube.com/shorts/3lQnP53OZn4",
           "durationSec": 45,
-          "views": 1199,
+          "views": 1242,
           "likes": 2
         },
         {
           "id": "8rmHcjH9p6A",
           "title": "국민대 2027 정시 총정리 | 1,175명·수능 100%·인문 국어 40%",
           "shortTitle": "국민대",
-          "publishedAt": "2026-11-27T19:08+09:00",
+          "publishedAt": "2026-11-27T19:08:53+09:00",
           "publishedLabel": "11월 27일 19:08",
           "url": "https://www.youtube.com/shorts/8rmHcjH9p6A",
           "durationSec": 48,
-          "views": 597,
+          "views": 618,
           "likes": 0
         },
         {
@@ -384,8 +421,8 @@
           "publishedLabel": "11월 27일 15:09",
           "url": "https://www.youtube.com/shorts/M3M6wHsq9cs",
           "durationSec": 48,
-          "views": 699,
-          "likes": 4
+          "views": 726,
+          "likes": 5
         },
         {
           "id": "gw0V0EQQMHg",
@@ -395,7 +432,7 @@
           "publishedLabel": "11월 26일 22:00",
           "url": "https://www.youtube.com/shorts/gw0V0EQQMHg",
           "durationSec": 48,
-          "views": 696,
+          "views": 715,
           "likes": 4
         },
         {
@@ -406,7 +443,7 @@
           "publishedLabel": "11월 26일 18:59",
           "url": "https://www.youtube.com/shorts/p43zabgaBx8",
           "durationSec": 48,
-          "views": 656,
+          "views": 667,
           "likes": 2
         },
         {
@@ -417,7 +454,7 @@
           "publishedLabel": "11월 26일 15:15",
           "url": "https://www.youtube.com/shorts/PSoS75hlTPQ",
           "durationSec": 48,
-          "views": 1040,
+          "views": 1052,
           "likes": 1
         },
         {
@@ -428,7 +465,7 @@
           "publishedLabel": "11월 25일 22:10",
           "url": "https://www.youtube.com/shorts/3pHg7OyFk3A",
           "durationSec": 45,
-          "views": 1458,
+          "views": 1512,
           "likes": 5
         },
         {
@@ -439,8 +476,8 @@
           "publishedLabel": "11월 25일 18:46",
           "url": "https://www.youtube.com/shorts/G8OCmoTH2G4",
           "durationSec": 47,
-          "views": 1348,
-          "likes": 4
+          "views": 1355,
+          "likes": 5
         },
         {
           "id": "T0PAJUde6Yw",
@@ -450,7 +487,7 @@
           "publishedLabel": "11월 25일 14:55",
           "url": "https://www.youtube.com/shorts/T0PAJUde6Yw",
           "durationSec": 48,
-          "views": 1496,
+          "views": 1524,
           "likes": 3
         },
         {
@@ -461,7 +498,7 @@
           "publishedLabel": "11월 24일 14:54",
           "url": "https://www.youtube.com/shorts/ZHU2ymHQEMs",
           "durationSec": 46,
-          "views": 1583,
+          "views": 1612,
           "likes": 4
         },
         {
@@ -472,7 +509,7 @@
           "publishedLabel": "11월 23일 18:50",
           "url": "https://www.youtube.com/shorts/rJaG_ILOg7o",
           "durationSec": 44,
-          "views": 1970,
+          "views": 1990,
           "likes": 6
         },
         {
@@ -483,7 +520,7 @@
           "publishedLabel": "11월 23일 14:44",
           "url": "https://www.youtube.com/shorts/DdLgMZTDmxk",
           "durationSec": 48,
-          "views": 1688,
+          "views": 1711,
           "likes": 4
         },
         {
@@ -494,7 +531,7 @@
           "publishedLabel": "11월 22일 21:55",
           "url": "https://www.youtube.com/shorts/VkD-XGPpDlM",
           "durationSec": 47,
-          "views": 1432,
+          "views": 1445,
           "likes": 3
         },
         {
@@ -505,7 +542,7 @@
           "publishedLabel": "11월 22일 18:56",
           "url": "https://www.youtube.com/shorts/rSndw3LGEPo",
           "durationSec": 47,
-          "views": 1372,
+          "views": 1375,
           "likes": 1
         },
         {
@@ -516,7 +553,7 @@
           "publishedLabel": "11월 22일 14:55",
           "url": "https://www.youtube.com/shorts/kaPeaNozlAQ",
           "durationSec": 43,
-          "views": 1488,
+          "views": 1497,
           "likes": 2
         },
         {
@@ -527,7 +564,7 @@
           "publishedLabel": "11월 21일 20:48",
           "url": "https://www.youtube.com/shorts/CEXIYJlHe40",
           "durationSec": 44,
-          "views": 1495,
+          "views": 1504,
           "likes": 3
         },
         {
@@ -538,7 +575,7 @@
           "publishedLabel": "11월 21일 18:02",
           "url": "https://www.youtube.com/shorts/p5DjyAgTPG0",
           "durationSec": 48,
-          "views": 1863,
+          "views": 1884,
           "likes": 5
         },
         {
@@ -549,7 +586,7 @@
           "publishedLabel": "11월 21일 15:11",
           "url": "https://www.youtube.com/shorts/OEZeBpUk8yc",
           "durationSec": 45,
-          "views": 1669,
+          "views": 1673,
           "likes": 5
         }
       ]
@@ -565,13 +602,13 @@
       "universityCount": 196,
       "status": "live",
       "statusLabel": "GA4 실측",
-      "source": "GA4 G-S9MYLSQM1V · 11/21~12/02",
-      "visitors": 27,
-      "pageviews": 59,
-      "periodLabel": "2026-11-21 ~ 2026-12-02 (KST)",
-      "latestDate": "12-01",
-      "pendingDate": "12-02",
-      "pendingNote": "12/02(당일)은 12-02 08:45 기준 아직 GA4에 집계된 데이터가 없습니다. 오늘 방문분은 집계 지연으로 다음 갱신에 반영됩니다.",
+      "source": "GA4 G-S9MYLSQM1V · 11/21~12/03",
+      "visitors": 28,
+      "pageviews": 62,
+      "periodLabel": "2026-11-21 ~ 2026-12-03 (KST)",
+      "latestDate": "12-02",
+      "pendingDate": "12-03",
+      "pendingNote": "12/03(당일)은 12-03 08:47 기준 아직 GA4에 집계된 데이터가 없습니다. 오늘 방문분은 집계 지연으로 다음 갱신에 반영됩니다.",
       "daily": [
         {
           "date": "11-21",
@@ -627,14 +664,19 @@
           "date": "12-01",
           "visitors": 1,
           "pageviews": 5
+        },
+        {
+          "date": "12-02",
+          "visitors": 2,
+          "pageviews": 3
         }
       ],
       "trafficSources": [
         {
           "name": "직접 방문(Direct)",
           "users": 25,
-          "pageviews": 56,
-          "value": 93
+          "pageviews": 58,
+          "value": 89
         },
         {
           "name": "SNS(Organic Social)",
@@ -647,6 +689,12 @@
           "users": 1,
           "pageviews": 2,
           "value": 4
+        },
+        {
+          "name": "검색(Organic Search)",
+          "users": 1,
+          "pageviews": 1,
+          "value": 4
         }
       ],
       "topPages": [
@@ -654,6 +702,11 @@
           "path": "/",
           "users": 27,
           "views": 38
+        },
+        {
+          "path": "/u/catholic.html",
+          "users": 1,
+          "views": 1
         },
         {
           "path": "/u/dankook.html",
@@ -721,6 +774,11 @@
           "views": 1
         },
         {
+          "path": "/u/snu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
           "path": "/u/sookmyung.html",
           "users": 1,
           "views": 1
@@ -739,6 +797,11 @@
           "path": "/u/hufs.html",
           "users": 0,
           "views": 1
+        },
+        {
+          "path": "/u/kau.html",
+          "users": 0,
+          "views": 1
         }
       ],
       "topUniversities": [],
@@ -749,155 +812,177 @@
       "url": "https://www.youtube.com/@susihanip",
       "subscribers": 7,
       "subscribersStatus": "public",
-      "totalViews": 22719,
+      "totalViews": 23490,
       "likes": 24,
-      "videoCount": 29,
+      "videoCount": 31,
       "schedule": "매일 15:00 · 19:00 · 22:00 (하루 3편)",
-      "nextUp": "오늘 15:00 업로드 예정 (12-02 08:38 기준 미게시)",
-      "checkedAt": "2026-12-02T08:38:00+09:00",
+      "nextUp": "오늘 15:00 업로드 예정 (12-03 08:36 기준 미게시)",
+      "checkedAt": "2026-12-03T08:36:00+09:00",
       "viewsNote": "영상 페이지 '조회수' 실측값 기준.",
       "videos": [
+        {
+          "id": "b9jSQYZYrmI",
+          "title": "한국항공대 2027 수시 총정리 | 604명·논술 100%·수능최저 2합6 47초",
+          "shortTitle": "한국항공대",
+          "publishedAt": "2026-12-02T18:52:39+09:00",
+          "publishedLabel": "12월 2일 18:52",
+          "url": "https://www.youtube.com/shorts/b9jSQYZYrmI",
+          "durationSec": 48,
+          "views": 152,
+          "likes": 0
+        },
+        {
+          "id": "szFTot7Wu8U",
+          "title": "가톨릭대 2027 수시 총정리 | 1,409명·논술 100%·수능최저 2합6 46초",
+          "shortTitle": "가톨릭대",
+          "publishedAt": "2026-12-02T14:48:13+09:00",
+          "publishedLabel": "12월 2일 14:48",
+          "url": "https://www.youtube.com/shorts/szFTot7Wu8U",
+          "durationSec": 47,
+          "views": 178,
+          "likes": 0
+        },
         {
           "id": "VBnw3I3TFTE",
           "title": "상명대 2027 수시 총정리 | 1,958명·서울 947·천안 1,011·수능최저 서울 미적용 46초",
           "shortTitle": "상명대",
-          "publishedAt": "2026-12-01T22:00+09:00",
+          "publishedAt": "2026-12-01T22:00:38+09:00",
           "publishedLabel": "12월 1일 22:00",
           "url": "https://www.youtube.com/shorts/VBnw3I3TFTE",
           "durationSec": 47,
-          "views": 111,
+          "views": 183,
           "likes": 0
         },
         {
           "id": "6mqjiqUmFWQ",
           "title": "명지대 2027 수시 총정리 | 2,027명·수능최저 미적용·교과면접 269명 48초",
           "shortTitle": "명지대",
-          "publishedAt": "2026-12-01T18:52+09:00",
+          "publishedAt": "2026-12-01T18:52:12+09:00",
           "publishedLabel": "12월 1일 18:52",
           "url": "https://www.youtube.com/shorts/6mqjiqUmFWQ",
           "durationSec": 48,
-          "views": 160,
+          "views": 179,
           "likes": 0
         },
         {
           "id": "J3MUwxI3BoU",
           "title": "광운대 2027 수시 총정리 | 1,135명·수능최저 미적용·논술 187명 48초",
           "shortTitle": "광운대",
-          "publishedAt": "2026-12-01T14:59+09:00",
+          "publishedAt": "2026-12-01T14:59:25+09:00",
           "publishedLabel": "12월 1일 14:59",
           "url": "https://www.youtube.com/shorts/J3MUwxI3BoU",
           "durationSec": 48,
-          "views": 74,
+          "views": 76,
           "likes": 0
         },
         {
           "id": "kl_c46emjBk",
           "title": "경기대 2027 수시 총정리 | 2,114명·수능최저 2개 영역 합 7·체육실기 신설 47초",
           "shortTitle": "경기대",
-          "publishedAt": "2026-11-30T18:59+09:00",
+          "publishedAt": "2026-11-30T18:59:27+09:00",
           "publishedLabel": "11월 30일 18:59",
           "url": "https://www.youtube.com/shorts/kl_c46emjBk",
           "durationSec": 48,
-          "views": 1027,
+          "views": 1090,
           "likes": 2
         },
         {
           "id": "vOei7bRtaKA",
           "title": "인천대 2027 수시 총정리 | 1,818명·수능최저 2개 영역·인공지능대학 48초",
           "shortTitle": "인천대",
-          "publishedAt": "2026-11-30T14:59+09:00",
+          "publishedAt": "2026-11-30T14:59:02+09:00",
           "publishedLabel": "11월 30일 14:59",
           "url": "https://www.youtube.com/shorts/vOei7bRtaKA",
           "durationSec": 48,
-          "views": 864,
+          "views": 977,
           "likes": 2
         },
         {
           "id": "JE4DC32gx8I",
           "title": "가천대 2027 수시 총정리 | 3,287명·지역의사선발 신설·한의예·약학 논술 47초",
           "shortTitle": "가천대",
-          "publishedAt": "2026-11-29T22:05+09:00",
+          "publishedAt": "2026-11-29T22:05:27+09:00",
           "publishedLabel": "11월 29일 22:05",
           "url": "https://www.youtube.com/shorts/JE4DC32gx8I",
           "durationSec": 48,
-          "views": 1057,
+          "views": 1066,
           "likes": 4
         },
         {
           "id": "OY6QtBn7nWc",
           "title": "인하대 2027 수시 총정리 | 2,464명·지역의사선발 신설·논술 80% 48초",
           "shortTitle": "인하대",
-          "publishedAt": "2026-11-29T18:53+09:00",
+          "publishedAt": "2026-11-29T18:53:33+09:00",
           "publishedLabel": "11월 29일 18:53",
           "url": "https://www.youtube.com/shorts/OY6QtBn7nWc",
           "durationSec": 48,
-          "views": 773,
+          "views": 781,
           "likes": 1
         },
         {
           "id": "uWGZRuULiss",
           "title": "아주대 2027 수시 총정리 | 1,623명·지역의사선발 신설·논술 182명 46초",
           "shortTitle": "아주대",
-          "publishedAt": "2026-11-29T14:47+09:00",
+          "publishedAt": "2026-11-29T14:47:16+09:00",
           "publishedLabel": "11월 29일 14:47",
           "url": "https://www.youtube.com/shorts/uWGZRuULiss",
           "durationSec": 47,
-          "views": 1037,
+          "views": 1048,
           "likes": 1
         },
         {
           "id": "r7H8kclp3UU",
           "title": "단국대 2027 수시 총정리 | 3,135명·논술 90%·지역의료인재 신설 46초",
           "shortTitle": "단국대",
-          "publishedAt": "2026-11-28T22:14+09:00",
+          "publishedAt": "2026-11-28T22:14:07+09:00",
           "publishedLabel": "11월 28일 22:14",
           "url": "https://www.youtube.com/shorts/r7H8kclp3UU",
           "durationSec": 47,
-          "views": 226,
+          "views": 230,
           "likes": 0
         },
         {
           "id": "K00kF8CfJ4w",
           "title": "세종대 2027 수시 총정리 | 1,857명·논술 2합5·세종인재 624명 45초",
           "shortTitle": "세종대",
-          "publishedAt": "2026-11-28T19:01+09:00",
+          "publishedAt": "2026-11-28T19:01:08+09:00",
           "publishedLabel": "11월 28일 19:01",
           "url": "https://www.youtube.com/shorts/K00kF8CfJ4w",
           "durationSec": 46,
-          "views": 308,
+          "views": 315,
           "likes": 0
         },
         {
           "id": "vJJayhHF6xE",
           "title": "숭실대 2027 수시 총정리 | 1,740명·수능최저 2합6·논술 248명 47초",
           "shortTitle": "숭실대",
-          "publishedAt": "2026-11-28T14:54+09:00",
+          "publishedAt": "2026-11-28T14:54:58+09:00",
           "publishedLabel": "11월 28일 14:54",
           "url": "https://www.youtube.com/shorts/vJJayhHF6xE",
           "durationSec": 48,
-          "views": 1101,
+          "views": 1112,
           "likes": 2
         },
         {
           "id": "zpzBC4dohZs",
           "title": "국민대 2027 수시 총정리 | 2,109명·수능최저 2합6·논술 205명 47초",
           "shortTitle": "국민대",
-          "publishedAt": "2026-11-27T21:57+09:00",
+          "publishedAt": "2026-11-27T21:57:22+09:00",
           "publishedLabel": "11월 27일 21:57",
           "url": "https://www.youtube.com/shorts/zpzBC4dohZs",
           "durationSec": 48,
-          "views": 1064,
+          "views": 1066,
           "likes": 1
         },
         {
           "id": "Pk-mgje-D20",
           "title": "숙명여대 2027 수시 총정리 | 1,310명·지역균형 287명·수능최저 개편 44초",
           "shortTitle": "숙명여대",
-          "publishedAt": "2026-11-27T18:52+09:00",
+          "publishedAt": "2026-11-27T18:52:57+09:00",
           "publishedLabel": "11월 27일 18:52",
           "url": "https://www.youtube.com/shorts/Pk-mgje-D20",
           "durationSec": 45,
-          "views": 1024,
+          "views": 1029,
           "likes": 0
         },
         {
@@ -908,7 +993,7 @@
           "publishedLabel": "11월 27일 14:55",
           "url": "https://www.youtube.com/shorts/AUkmvXSnY3U",
           "durationSec": 45,
-          "views": 720,
+          "views": 734,
           "likes": 0
         },
         {
@@ -919,7 +1004,7 @@
           "publishedLabel": "11월 26일 21:54",
           "url": "https://www.youtube.com/shorts/2Th9xU0O0XM",
           "durationSec": 47,
-          "views": 411,
+          "views": 421,
           "likes": 1
         },
         {
@@ -930,7 +1015,7 @@
           "publishedLabel": "11월 26일 19:03",
           "url": "https://www.youtube.com/shorts/lzNbsGsrC6M",
           "durationSec": 49,
-          "views": 227,
+          "views": 237,
           "likes": 0
         },
         {
@@ -941,7 +1026,7 @@
           "publishedLabel": "11월 26일 14:50",
           "url": "https://www.youtube.com/shorts/j1xehfc8jl4",
           "durationSec": 48,
-          "views": 364,
+          "views": 371,
           "likes": 0
         },
         {
@@ -952,7 +1037,7 @@
           "publishedLabel": "11월 25일 21:50",
           "url": "https://www.youtube.com/shorts/tEpa2M5PHkA",
           "durationSec": 44,
-          "views": 571,
+          "views": 579,
           "likes": 0
         },
         {
@@ -963,7 +1048,7 @@
           "publishedLabel": "11월 25일 18:49",
           "url": "https://www.youtube.com/shorts/C8MM9eq0g8s",
           "durationSec": 46,
-          "views": 448,
+          "views": 457,
           "likes": 0
         },
         {
@@ -974,7 +1059,7 @@
           "publishedLabel": "11월 25일 14:58",
           "url": "https://www.youtube.com/shorts/T7tj53VuwWc",
           "durationSec": 48,
-          "views": 655,
+          "views": 660,
           "likes": 0
         },
         {
@@ -985,7 +1070,7 @@
           "publishedLabel": "11월 24일 14:48",
           "url": "https://www.youtube.com/shorts/mSHLXTlS7Vo",
           "durationSec": 48,
-          "views": 1161,
+          "views": 1166,
           "likes": 1
         },
         {
@@ -996,7 +1081,7 @@
           "publishedLabel": "11월 23일 19:01",
           "url": "https://www.youtube.com/shorts/SXTSdrCexI8",
           "durationSec": 47,
-          "views": 1343,
+          "views": 1363,
           "likes": 0
         },
         {
@@ -1018,7 +1103,7 @@
           "publishedLabel": "11월 22일 21:49",
           "url": "https://www.youtube.com/shorts/1xWdTQvFZVM",
           "durationSec": 47,
-          "views": 549,
+          "views": 553,
           "likes": 0
         },
         {
@@ -1029,7 +1114,7 @@
           "publishedLabel": "11월 22일 18:48",
           "url": "https://www.youtube.com/shorts/kwrdgImuvig",
           "durationSec": 47,
-          "views": 1283,
+          "views": 1284,
           "likes": 1
         },
         {
@@ -1040,7 +1125,7 @@
           "publishedLabel": "11월 22일 14:47",
           "url": "https://www.youtube.com/shorts/WOsYa0GiZWQ",
           "durationSec": 47,
-          "views": 1525,
+          "views": 1537,
           "likes": 2
         },
         {
@@ -1051,7 +1136,7 @@
           "publishedLabel": "11월 21일 21:07",
           "url": "https://www.youtube.com/shorts/LZwnWhUBcp0",
           "durationSec": 45,
-          "views": 647,
+          "views": 649,
           "likes": 1
         },
         {
@@ -1062,7 +1147,7 @@
           "publishedLabel": "11월 21일 20:16",
           "url": "https://www.youtube.com/shorts/4fSGGB82UaI",
           "durationSec": 45,
-          "views": 1374,
+          "views": 1376,
           "likes": 0
         },
         {
@@ -1073,7 +1158,7 @@
           "publishedLabel": "11월 21일 20:05",
           "url": "https://www.youtube.com/shorts/P_ImIXkuP4E",
           "durationSec": 47,
-          "views": 1416,
+          "views": 1422,
           "likes": 2
         }
       ]
