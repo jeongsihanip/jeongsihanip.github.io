@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "channel": {
   "name": "정시한입",
   "handle": "@jeongsihanip",
@@ -771,19 +771,20 @@
   {
    "id": "dongduk",
    "name": "동덕여자대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울 성북(하월곡)캠퍼스",
    "region": "서울",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 정원 내 559명 (가 243 · 나 223 · 다 93)",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
-   "summary": "수능 100% 중심 | 가·나·다군 모집",
-   "noticeUrl": "https://admission.dongduk.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 476명 = 가 160(자율전공학부 93 · 데이터사이언스 30 · 약학 20 · 큐레이터 12 · 앙트러프러너십 5) · 나 223(수능 168 · 실기 55) · 다 93(실기 8개 모집단위) · 정원 외 83명 포함 정시 559명 (수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 11:00 ~ 1. 7.(목) 18:00 · 서류 1. 11.(월) 18:00 소인 · 최초합격 2. 5.(금) 17:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능우수자 수능 100%·수능최저 미적용 | 국·수 우수 35·25 + 영어 20 + 탐구 1과목 20 | 약학과만 국25·수35(미적·기하 필수)·탐 2과목 20 | 2027 학교폭력 감점 10~400점·자연계열 수학 가산점 폐지·평생학습자 전형 폐지",
+   "noticeUrl": "https://ipsi.dongduk.ac.kr/ipsi/main/index.do",
+   "pdfUrl": "https://ipsi.dongduk.ac.kr/afile/fileDownloadById/26110244376OTAFV.do",
+   "shortsUrl": "https://youtube.com/shorts/IPa6IDpeTGU",
+   "updated": "2026-12-02"
   },
   {
    "id": "catholic",
