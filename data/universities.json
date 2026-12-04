@@ -449,18 +449,19 @@
   {
    "id": "knu",
    "name": "경북대학교",
-   "campus": "대구캠퍼스",
+   "campus": "대구 북구(산격) · 상주캠퍼스",
    "region": "지방",
    "group": [
     "가군",
     "나군"
    ],
-   "quota": "정시 1,040명 (가 485 · 나 555)",
-   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 6.(수) 18:00",
-   "summary": "수능 100% | 일반 1,009 · 지역인재 31 | AI대학 신설·의예 지역의사선발전형 신설",
-   "noticeUrl": "https://ipsi1.knu.ac.kr/notice/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 1,040명 = 가 485(일반 454 · 지역인재 31) · 나 555 (수시 이월 전) · 자율전공학부 81명(나군) · 정원 외는 수시 미충원 시",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 · 서류 1. 7.(목) 18:00 · 최초합격 2. 5.(금) 16:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(1,000점) 일괄합산 | 인문 국300·수200·탐200·영100 / 자연 국200·수300·탐200·영100 / 자율전공·과학기술·생태환경 국250·수250 | 자연계열 과탐 1과목당 5% 가산 · 수능최저는 모바일AI공학전공만 3합 3 | 2027 자율학부1 가→나 · 디자인학과 수능60+실기40 · 의예 지역의사선발전형 신설",
+   "noticeUrl": "https://ipsi1.knu.ac.kr/mojib/?m_type=JEONGSI",
+   "pdfUrl": "https://ipsi1.knu.ac.kr/_common/new_download_file.php?menu=mojib&m_no=43&field=m_pdf",
+   "shortsUrl": "https://youtube.com/shorts/BJhbTtIVva0",
+   "updated": "2026-12-04"
   },
   {
    "id": "jnu",
