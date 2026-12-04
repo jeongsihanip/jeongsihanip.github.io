@@ -499,18 +499,19 @@
   {
    "id": "cnu",
    "name": "충남대학교",
-   "campus": "대전캠퍼스",
+   "campus": "대전 유성(대학로)캠퍼스 · 의예과 대덕 · 세종공동캠퍼스",
    "region": "지방",
    "group": [
     "가군",
     "나군"
    ],
-   "quota": "정시 정원 내 810명 (가 397 · 나 413)",
-   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00",
-   "summary": "수능 100% | 인문 국어 45%·자연 수학 45% | 전공자율선택제 확대",
-   "noticeUrl": "https://ipsi.cnu.ac.kr/html/uadm/sub02/sub02_0203.html",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 810명 = 가 397(일반 356 · 지역인재 38 · 국가안보 3) · 나 413(일반 388 · 실기 25) (수시 이월 전) · 다군 미운영 · 정원 외는 수시 미충원 시",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 · 서류 1. 8.(금) 18:00 · 최초합격 2. 4.(목) 15:00 · 등록 2. 10.~2. 12. 16:00",
+   "summary": "수능 100%(300점) 일괄합산 · 체육교육 2단계 실기 26.8% | 인문 국135·수75·탐45+45 / 자연 국75·수135·탐45+45 / 자율전공융합 105·105 | 영어 9등급 -26 · 한국사 최대 -2 | 자연계 과탐 표준점수 10% 가산 · 수능최저는 해양안보학전공만 3개 영역 11등급 | 2027 농생명 학과별 모집 · AI대학 신설 · 810명(788→)",
+   "noticeUrl": "https://ipsi.cnu.ac.kr/_prog/_board/?mode=V&no=2026419&code=notice_faculty&site_dvs_cd=uadm&menu_dvs_cd=0201&post_dvs_cd=02",
+   "pdfUrl": "https://ipsi.cnu.ac.kr/Upl/uadm/yokang/0203_A_0_1796015718.pdf",
+   "shortsUrl": "https://youtube.com/shorts/FqEB7rjD-7E",
+   "updated": "2026-12-04"
   },
   {
    "id": "cbnu",
