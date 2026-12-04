@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "channel": {
   "name": "정시한입",
   "handle": "@jeongsihanip",
@@ -431,19 +431,20 @@
   {
    "id": "pusan",
    "name": "부산대학교",
-   "campus": "부산캠퍼스",
+   "campus": "부산 금정(장전)캠퍼스 · 양산 · 밀양",
    "region": "지방",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 정원 내 1,552명 (가 797 · 나 685 · 다 70)",
-   "schedule": "2027. 1. 5.(화) 10:00 ~ 1. 7.(목) 18:00",
-   "summary": "수능 100% | 인문 국어 32%·자연 수학 32%, 영어 20% | 의예·치의예는 학업충실도평가 반영",
-   "noticeUrl": "https://go.pusan.ac.kr/college_2016/pages/index.asp?b=B_1_1&p=50",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 1,552명 = 가 797(수능 749 · 지역인재 48) · 나 685(수능 615 · 지역인재 70) · 다 70 (수시 이월 전) · 자유전공학부 40명 가군 · 정원 외는 수시 미충원 시",
+   "schedule": "2027. 1. 5.(화) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 8.(금) 12:00 · 최초합격 2. 4.(목) 16:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(1,000점) 일괄선발·수능최저는 의예·치의예만 | 인문 국300·수250·탐250·영200 / 자연 국200·수300·탐300·영200 | 과탐 2과목 5% 가산(자연계열 전체·도시공학과 제외) | 2027 응용생명융합 가→나 · AI컴퓨팅 나→다 · X-모빌리티·스마트가전 다군 신설",
+   "noticeUrl": "https://go.pusan.ac.kr/college_2016/pages/index.asp?p=50&b=B_1_1&bn=50445&m=read&nPage=1",
+   "pdfUrl": "https://go.pusan.ac.kr/college_2016/_common/new_download_file.asp?menu=boardfile&file_no=4436",
+   "shortsUrl": "https://youtube.com/shorts/ehJ4FEJlU68",
+   "updated": "2026-12-04"
   },
   {
    "id": "knu",
