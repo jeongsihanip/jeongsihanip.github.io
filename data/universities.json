@@ -484,18 +484,19 @@
   {
    "id": "jbnu",
    "name": "전북대학교",
-   "campus": "전주캠퍼스",
+   "campus": "전주(덕진)캠퍼스 · 익산 특성화캠퍼스",
    "region": "지방",
    "group": [
     "가군",
     "나군"
    ],
-   "quota": "정시 정원 내 958명 (가 412 · 나 546)",
-   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 19:00",
-   "summary": "수능 100%(500점) | 인문 국어 40%·자연 수학 40% | 예술대는 수시 이월 시 교과+실기",
-   "noticeUrl": "https://enter.jbnu.ac.kr/submenu.do?board_seq=25947&categoryid=2&menuurl=fpotGuatDnhsqjCnl16KOw%3D%3D",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 958명 = 가 412(일반 407 · 지역인재 5) · 나 546(일반 492 · 지역인재 21 · 실기 33) (수시 이월 전) · 다군 미운영",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 19:00 · 최초합격 2. 5.(금) 14:00",
+   "summary": "수능 100%(전형총점 500점) · 수능최저 미적용 | 인문 국40·수30·탐30 / 자연 국30·수40·탐30 (과탐 10% 가산) | 다군 미운영 · 2027 AI대학 신설 · 예술대학 학생부교과+실기 · 의예과 지역의사선발 신설",
+   "noticeUrl": "https://enter.jbnu.ac.kr/submenu.do?menuurl=miPMzZuRMGxzpDoeA1nFTg%3D%3D",
+   "pdfUrl": "https://enter.jbnu.ac.kr/file/download.do?sfn=20261030021240145_1.%2B2027%ED%95%99%EB%85%84%EB%8F%84%2B%EC%A0%95%EC%8B%9C%2B%EA%B0%80%C2%B7%EB%82%98%EA%B5%B0%2B%EB%8C%80%ED%95%99%2B%EC%8B%A0%EC%9E%85%EC%83%9D%2B%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf",
+   "shortsUrl": "https://youtube.com/shorts/-y9bhXfrklI",
+   "updated": "2026-12-05"
   },
   {
    "id": "cnu",
