@@ -466,19 +466,20 @@
   {
    "id": "jnu",
    "name": "전남대학교",
-   "campus": "광주캠퍼스",
+   "campus": "광주 북구(용봉)캠퍼스 · 여수캠퍼스",
    "region": "지방",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 정원 내 916명 (가 532 · 나 327 · 다 57)",
-   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00",
-   "summary": "수능 100% | 인문 국어 32%·자연 수학 32% | 디자인 실기 70% | 지역의사 광역권 9명",
-   "noticeUrl": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=393&bbsMode=view&cate=1566&key=1864",
-   "pdfUrl": "https://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=393&bbsMode=download&fileCode=2573128",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 916명 = 가 532(일반 495 · 지역인재 28 · 지역의사 광역권 9) · 나 327(일반 304 · 지역인재 9 · 예능 14) · 다 57 (수시 이월 전) · 광주 815 · 여수 89 · 치의학전문대학원 학·석사통합 12",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 · 최초합격 1. 28.(목) 15:00",
+   "summary": "수능 100%(1,000점) 일괄합산 · 수능최저 미적용 | 인문 국어 320·수학 240·탐구 120+120·영어 200 / 자연 국어 240·수학 320 | 디자인·음악·국악·미술 수능 30+실기 70 · 음악교육 80+20 | 2027 의학과 지역의사 광역권 9명 신설 · 인공지능학부 확률과통계 허용 · 수산해양대학 다군→가군",
+   "noticeUrl": "https://admission.jnu.ac.kr/",
+   "pdfUrl": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000257032&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000023&searchSyr=2027",
+   "shortsUrl": "https://youtube.com/shorts/BB4Yw3k706Q",
+   "updated": "2026-12-05"
   },
   {
    "id": "jbnu",
