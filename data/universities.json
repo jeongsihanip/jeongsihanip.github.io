@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "channel": {
   "name": "정시한입",
   "handle": "@jeongsihanip",
@@ -517,19 +517,20 @@
   {
    "id": "cbnu",
    "name": "충북대학교",
-   "campus": "청주캠퍼스",
+   "campus": "충북 청주(개신)캠퍼스 · 의예과·약학 오송 · 수의학과 세종",
    "region": "지방",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 565명 (가 196 · 나 329 · 다 40)",
-   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 19:00",
-   "summary": "수능 100% | 모집군 대거 이동 | 지역의사 13명 · 다군 자율전공 40명",
-   "noticeUrl": "https://ipsi.cbnu.ac.kr/kor/BBSMSTR_000000000013/24151/view.do",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 561명 = 가 192(일반 188 · 지역인재 4) · 나 325(일반 282 · 지역인재 30 · 지역의사 13 · 실기 4) · 다 40(인문사회자율 10 · 자연과학자율 30) (수시 이월 전) · 정원 외 4 포함 총 565명",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 19:00 · 서류 1. 13.(수) 18:00 · 체육 실기 1. 14. · 미술 실기 1. 21. · 최초합격 2. 5.(금) 17:00",
+   "summary": "수능 100%(1,000점) 일괄합산 · 수능최저 미적용 | 인문 국어 30·수학 20·영어 20·탐구 30 / 자연 국어 20·수학 30·영어 20·탐구 30 / 예체능 국어 40·영어 20·탐구 40 | 체육교육과 수능 650+실기 350 · 미술·디자인 500+500 | 2027 가·나군 모집군 대이동 · 의예과 지역의사 4개 전형 13명 신설 · 미술학과 수시 이월 · 정시 682명→565명",
+   "noticeUrl": "https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000013/lst.do",
+   "pdfUrl": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000242856&fileSn=1&menuId=PCUVTINF2000&downLogYn=Y&unvCd=0000030&searchSyr=2027",
+   "shortsUrl": "https://youtube.com/shorts/kk-hK6QxZWY",
+   "updated": "2026-12-05"
   },
   {
    "id": "kangwon",
