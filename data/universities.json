@@ -554,18 +554,19 @@
   {
    "id": "jeju",
    "name": "제주대학교",
-   "campus": "제주캠퍼스",
+   "campus": "제주(아라)캠퍼스 · 사라캠퍼스(교육대학)",
    "region": "지방",
    "group": [
-    "가군",
-    "나군"
+    "나군",
+    "다군"
    ],
-   "quota": "정시 정원 내 641명 (가 298 · 나 343)",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
-   "summary": "수능 100% 중심 | 가·나군 모집 | 제주 지역인재 전형 운영",
-   "noticeUrl": "https://ibsi.jejunu.ac.kr/10000048?bbs_seq=46162&categorycode=0&mode=view&search_key=title&value=2027",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 641명 = 나 298(일반 281 · 지역인재 9 · 지역의사 8) · 다 343 (수시 이월 전) · 2026학년도 650명 → 9명 감소",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 · 합격 2. 5.(금) 10:00",
+   "summary": "수능 100%(1,000점) 일괄합산 · 수능최저 미적용 | 인문 국·탐 30 · 수 20 / 자연 수·탐 30 | 2027 지역의사 3개 전형 신설 · 체육교육과 실기 3종목",
+   "noticeUrl": "https://ibsi.jejunu.ac.kr/10000048?bbs_seq=46162&mode=view",
+   "pdfUrl": "https://ibsi.jejunu.ac.kr/files/ibsi/content/202609/a0158400dfcb5389952292883730f39f.pdf",
+   "shortsUrl": "https://youtube.com/shorts/D9OzkccUIDA",
+   "updated": "2026-12-06"
   },
   {
    "id": "gnu",
