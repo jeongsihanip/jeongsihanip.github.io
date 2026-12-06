@@ -570,19 +570,19 @@
   {
    "id": "gnu",
    "name": "경상국립대학교",
-   "campus": "진주캠퍼스",
+   "campus": "진주(가좌)·칠암·통영캠퍼스",
    "region": "지방",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 정원 내 915명 (가 191 · 나 539 · 다 185)",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) 18:00",
-   "summary": "수능 100% | IT공과·건설환경공과 다군 이동 | 미술·음악교육 실기고사 폐지",
+   "quota": "정시 정원 내 915명 = 가 191(일반 155 · 지역인재 36) · 나 539 · 다 185 (수시 이월 전) · 2026학년도 866명 → 49명 증가",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) 18:00 · 서류 1. 8.(금) 18:00 · 합격 2. 5.(금) 16:00",
+   "summary": "수능 100%(1,000점) 일괄합산 · 수능최저 미적용 | 인문 국30·수25·영20·탐25 / 자연 국25·수30·영20·탐25 / 예체능 국40·영30·탐30 | 2027 다군 정시 신설 185명 · AI대학 신설 · 의예과 지역의사선발전형 신설 · 실기고사 폐지",
    "noticeUrl": "https://www.gnu.ac.kr/new/na/ntt/selectNttInfo.do?bbsId=1944&mi=4948&nttSn=8321449",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "pdfUrl": "https://www.gnu.ac.kr/common/nttFileDownload.do?fileKey=c75deb7f96a22e1466af8d3b00c67d19",
+   "shortsUrl": "https://youtube.com/shorts/sVsuXIDn6AQ"
   },
   {
    "id": "pknu",
