@@ -851,19 +851,20 @@
   {
    "id": "inu",
    "name": "인천대학교",
-   "campus": "인천캠퍼스",
+   "campus": "인천 송도캠퍼스",
    "region": "수도권",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 정원 내 892명 (가 480 · 나 64 · 다 348)",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
-   "summary": "수능 100% 중심 | 가 480·다 348 | 인천 지역인재",
-   "noticeUrl": "https://admission.inu.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 754명 = 가 405(일반 404+1) · 나 64(자유전공학부 인문 26·자연 38) · 다 285(수능 277·실기 8) (수시 이월 전) · 정원 외 138명 포함 892명",
+   "schedule": "2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 11.(월) 17:00 · 합격 2. 5.(금) · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(1,000점) · 수능최저 미적용 | 인문 국35·수30·탐25·영10 / 자연 국25·수35·탐30·영10 | 2027 인공지능대학 신설 · 스포츠과학부 실기 2종목",
+   "noticeUrl": "https://admission.inu.ac.kr/submenu.do?menuurl=69HsiUDd88Yz%2f6q8AbV4%2bA%3d%3d",
+   "pdfUrl": "https://admission.inu.ac.kr/file/download.do?sfn=20260930091050295_2027%ED%95%99%EB%85%84%EB%8F%84+%EC%9D%B8%EC%B2%9C%EB%8C%80%ED%95%99%EA%B5%90+%EC%A0%95%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95(%EC%B5%9C%EC%A2%85).pdf&ofn=2027_inu_jeongsi.pdf",
+   "shortsUrl": "https://youtube.com/shorts/OSoHt8TNbmQ",
+   "updated": "2026-12-07"
   },
   {
    "id": "hansung",
