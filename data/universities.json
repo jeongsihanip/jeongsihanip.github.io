@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "channel": {
   "name": "정시한입",
   "handle": "@jeongsihanip",
@@ -146,6 +146,24 @@
    "pdfUrl": "https://go.hanyang.ac.kr/resources/upload_data/mojib/20260901085840709_.pdf",
    "shortsUrl": "https://youtube.com/shorts/rJaG_ILOg7o",
    "region": "서울"
+  },
+  {
+   "id": "hanyang-erica",
+   "name": "한양대학교 ERICA",
+   "campus": "경기 안산(ERICA)캠퍼스",
+   "group": [
+    "가군",
+    "나군",
+    "다군"
+   ],
+   "quota": "정시 정원 내 833명 = 가 514(일반 404 · 디자인 80 · 스포츠 30) · 나 319(LIONS자율전공 94 포함) (수시 이월 전) · 정원 외 123명 포함 956명",
+   "schedule": "2027. 1. 5.(화) 10:00 ~ 1. 7.(목) 18:00",
+   "summary": "수능 100%(1,000점) · 수능최저 미적용 | 자연·상경 국25·수35·영15·탐25, 인문 국·수 30, LIONS자율전공 영10 | 2027 영어 9등급 환산 85→0점 · 서류 전면 온라인",
+   "noticeUrl": "https://goerica.hanyang.ac.kr/admission/html/counsel/all_notice_view.asp?idx=2343",
+   "pdfUrl": "https://goerica.hanyang.ac.kr/common/download.File.asp?strRealFileName=/upload/BBS0004/20260831170431DN3KET.PDF&strFileName=%ED%95%9C%EC%96%91%EB%8C%80%ED%95%99%EA%B5%90+ERICA+2027%ED%95%99%EB%85%84%EB%8F%84+%EC%A0%95%EC%8B%9C+%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95%2Epdf",
+   "shortsUrl": "https://youtube.com/shorts/ka9HDEFdZIA",
+   "region": "경기",
+   "updated": "2026-12-07"
   },
   {
    "id": "cau",
