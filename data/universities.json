@@ -691,19 +691,20 @@
   {
    "id": "gachon",
    "name": "가천대학교",
-   "campus": "성남 글로벌캠퍼스",
+   "campus": "성남 글로벌캠퍼스 · 인천 메디컬캠퍼스",
    "region": "수도권",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 정원 내 1,307명 (가 428 · 나 428 · 다 451)",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) 18:00",
-   "summary": "수능 100%(일반전형1) | 국·수 우수영역 40·30% | 메디컬캠퍼스(인천) 별도",
-   "noticeUrl": "https://www.gachon.ac.kr/admission",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 1,307명 = 가 428(일반전형1 347 · 일반전형2 75 · 실기 6) · 나 428(346 · 82) · 다 451(378 · 73) (수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) 18:00 · 서류 1. 8.(금) 13:00 · 수능위주 합격 1. 22.(금) · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(일반전형1·2) · 수능최저 미적용 | 일반1 국·수 우수 40·30 + 영·탐 우수 20·10 | 의예·약학 국25·수30·영20·과탐25 | 2027 영어 비중 축소(35→20%) · 일반2 표준점수→등급",
+   "noticeUrl": "https://admission.gachon.ac.kr/admission/html/regular/guide.asp",
+   "pdfUrl": "https://admission.gachon.ac.kr/upload/BBS0021/20261113172843MBT5BA.PDF",
+   "shortsUrl": "https://youtube.com/shorts/MBzzOyE093k",
+   "updated": "2026-12-07"
   },
   {
    "id": "kyonggi",
