@@ -835,19 +835,20 @@
   {
    "id": "kau",
    "name": "한국항공대학교",
-   "campus": "고양캠퍼스",
+   "campus": "경기 고양 덕양구",
    "region": "수도권",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 일반학생 221명 (가 99 · 나 67 · 다 55)",
-   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00",
-   "summary": "수능 100% | 공학계열 수학 35%·과탐 5% 가산 | 항공운항학과 신체검사",
-   "noticeUrl": "http://ibhak.kau.ac.kr",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 221명 = 가 99 · 나 67 · 다 55 (수시 이월 전) · 정원 외 45명 포함 266명",
+   "schedule": "원서 2027. 1. 4.(월) 09:00~1. 7.(목) 18:00 · 서류 1. 11.(월) 12:00 · 최초합격 2. 5.(금) · 등록 2. 10.~2. 12. 14:00",
+   "summary": "수능 100%·수능최저 미적용 | 공과·AI융합 국20·수35·영20·탐25 + 과탐 5% 가산 | 항공·경영·항공운항은 국25·수30 또는 국30·수25 중 상위 반영 | 항공운항은 신체검사 3배수·적합만 합격 | 2027 무전공 입학·복수전공 의무, 항공운항 다군→나군",
+   "noticeUrl": "https://ibhak.kau.ac.kr/admission/html/regular/guide.asp",
+   "pdfUrl": "https://ibhak.kau.ac.kr/upload/GUIDES/20261012160340001.pdf",
+   "shortsUrl": "https://youtube.com/shorts/44SBZKWlGG4",
+   "updated": "2026-12-08"
   },
   {
    "id": "inu",
