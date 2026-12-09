@@ -1265,19 +1265,20 @@
   {
    "id": "tue",
    "name": "한국공학대학교",
-   "campus": "시흥캠퍼스",
+   "campus": "경기 시흥 (정왕동)",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 505명 · 2027학년도 총 1,680명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능위주 505명 | 시흥캠퍼스, 정시 모집요강 입학처 게시",
-   "noticeUrl": "https://iphak.tukorea.ac.kr/jungsi/guide.htm?bbsid=guide&ctg_cd=jungsi",
-   "pdfUrl": "",
-   "shortsUrl": "",
-   "region": "수도권"
+   "quota": "정시 정원 내 449명 = 가군 66(전부 자율전공) · 나군 226 · 다군 157 (수시 이월 전) · 정원 외 농어촌 55명 포함 504명",
+   "schedule": "원서 2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 합격 2. 5.(금) 이전 · 등록 2. 10.(수) ~ 2. 12.(금) 16:00",
+   "summary": "수능 100% 일괄합산 500점·수능최저 미적용 | 일반학생1 국25·수35·영20·탐20, 경영학부 30·30·20·20 | 일반학생2 수학 필수 상위 3개 영역 45·35·20 | 수학 미적분·기하 백분위 10% 가산 | 2027 일반학생1 280명(+4)·일반학생2 169명(-5)",
+   "noticeUrl": "https://iphak.tukorea.ac.kr/jungsi/guide.htm?bbsid=guide&ctg_cd=jungsi&page=1&mode=view&bltn_seq=13693",
+   "pdfUrl": "https://iphak.tukorea.ac.kr/bbs/fileview.php?bbsid=guide&file_seq=2041&save_file_nm=guide_20261029152250_4347.pdf",
+   "shortsUrl": "https://youtube.com/shorts/1rPR5odZmGQ",
+   "region": "수도권",
+   "updated": "2026-12-09"
   },
   {
    "id": "knsu",
