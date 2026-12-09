@@ -1326,17 +1326,18 @@
   {
    "id": "ginue",
    "name": "경인교육대학교",
-   "campus": "인천·안양캠퍼스",
+   "campus": "인천 계양캠퍼스 · 경기 안양캠퍼스",
    "group": [
     "나군"
    ],
-   "quota": "정시 179명 · 2027학년도 총 584명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능위주 179명 + 자율화 3명 | 정시 모집요강(2027) 입학본부 게시",
-   "noticeUrl": "https://ipsi.ginue.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN023&mode=view&board_seq=47239",
+   "quota": "정시 정원 내 172명 (수능(일반학생) · 수시 이월 전) · 정원 외 10명 포함 182명",
+   "schedule": "원서 2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 18:00 · 최초합격 2. 5.(금) 14:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(1,000점) · 수능최저 영어 3등급·한국사 4등급 | 국·수·영·탐 각 25%, 미적·기하 3% 가산 | 초등교육과 단일 모집단위 · 2027 172명(-1)",
+   "noticeUrl": "https://ipsi.ginue.ac.kr/ipsi/CMS/Board/Board.do?board_seq=47239&mCode=MN023&mgr_seq=138&mode=view",
    "pdfUrl": "https://ipsi.ginue.ac.kr/ipsi/ajx_json/UploadMgr/downloadRun.do?qcode=Qm9hcmQsNzgyMTQsWQ==",
-   "shortsUrl": "",
-   "region": "수도권"
+   "shortsUrl": "https://youtube.com/shorts/IZDJ2vVvTZc",
+   "region": "수도권",
+   "updated": "2026-12-09"
   },
   {
    "id": "gjue",
