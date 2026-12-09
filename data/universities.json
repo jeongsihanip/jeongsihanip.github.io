@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "channel": {
   "name": "정시한입",
   "handle": "@jeongsihanip",
@@ -1219,17 +1219,18 @@
   {
    "id": "hknu",
    "name": "한경국립대학교",
-   "campus": "안성캠퍼스",
+   "campus": "경기 안성캠퍼스 · 평택캠퍼스",
    "group": [
     "다군"
    ],
-   "quota": "정시 282명 · 2027학년도 총 1,436명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능위주 중심 | 안성캠퍼스, 수시 이월 반영 전",
-   "noticeUrl": "https://ipsi.hknu.ac.kr/mojib/mojib.php?m_type=JEONGSI",
-   "pdfUrl": "",
-   "shortsUrl": "",
-   "region": "수도권"
+   "quota": "정시 정원 내 279명 (다군 단독, 수시 이월 전) = 일반 226(학과별 157 · HK자율전공학부Ⅰ 47 · 유형2 단과대학 22) · 디자인 43(시각미디어 40 · 제품공간 3) · 스포츠 10 · 특수교육대상자·음악특기자·정원 외 5개 전형은 수시 미충원 인원만",
+   "schedule": "원서 2027. 1. 4.(월) 09:00~1. 7.(목) 18:00 · 서류 1. 13.(수) 18:00(소인) · 실기·면접 1. 25.(월)·디자인 1. 26.(화) · 합격 2. 5.(금) 14:00 · 등록 2. 10.~2. 12. 16:00",
+   "summary": "수능 100%(일반전형)·수능최저 미적용 | 국·수·영 중 성적우수 2개 영역 각 40% + 탐구 1과목 20% 모두 반영 | 영어 1등급 100~9등급 20점 | 가산점 공과·AI융합 미적분·기하 20%·과탐Ⅱ 15%, 생명자원과학·HK자율전공 15% | 스포츠과학 수능 60+실기 40 · 디자인 수능 40+실기 60 | 한국사 응시 필수, 직업탐구 미반영 | 2027 6개 단과대학·42개 학과 체제, 인공지능학과 통합, HK자율전공학부(평택) 신설",
+   "noticeUrl": "https://ipsi.hknu.ac.kr/help/notice_view.php?bn=5453&nPage=1",
+   "pdfUrl": "https://ipsi.hknu.ac.kr/_common/new_download_file.php?menu=boardfile&file_no=1202",
+   "shortsUrl": "https://youtube.com/shorts/zqMyl9ZPxv0",
+   "region": "수도권",
+   "updated": "2026-12-09"
   },
   {
    "id": "koreatech",
