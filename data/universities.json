@@ -2014,18 +2014,19 @@
   {
    "id": "cha",
    "name": "차의과학대학교",
-   "campus": "경기 포천캠퍼스",
+   "campus": "경기 포천 (단일 캠퍼스)",
    "group": [
     "나군",
     "다군"
    ],
-   "quota": "정시 163명 · 2027학년도 총 541명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능 163 | 나군·다군 분할모집",
-   "noticeUrl": "https://admission.cha.ac.kr/%ec%88%98%ec%8b%9c%eb%aa%a8%ec%a7%91/%ec%88%98%ec%8b%9c-%eb%aa%a8%ec%a7%91%ec%9a%94%ea%b0%95/",
-   "pdfUrl": "",
-   "shortsUrl": "",
-   "region": "수도권"
+   "quota": "정시 정원 내 185명 = 나군 약학 12 · 다군 간호 31 · 글로벌미래인재 142 (수능(일반전형), 수시 이월 전) · 입학정원 574명",
+   "schedule": "원서 2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 (유웨이어플라이) · 서류 1. 4.~1. 8. 소인 · 합격 2. 5. 16:00 · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%(100점) 일괄합산·면접 미실시·수능최저 미적용 | 나군 약학 12 · 다군 간호 31 · 글로벌미래인재 142 | 영어 1등급 100·5등급 60·한국사 필수 | 미적분·기하 5% 가산 | 글로벌미래인재대학 무전공 입학",
+   "noticeUrl": "https://admission.cha.ac.kr/?kboard_content_redirect=3421",
+   "pdfUrl": "https://admission.cha.ac.kr/wp-content/uploads/2026/11/%EA%B3%B5%EA%B0%9C-2027%ED%95%99%EB%85%84%EB%8F%84-%EC%B0%A8%EC%9D%98%EA%B3%BC%ED%95%99%EB%8C%80%ED%95%99%EA%B5%90-%EC%A0%95%EC%8B%9C-%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95-%EB%94%94%EC%9E%90%EC%9D%B8%EB%B3%B8.pdf",
+   "shortsUrl": "https://youtube.com/shorts/s0-oE87M9io",
+   "region": "수도권",
+   "updated": "2026-12-10"
   },
   {
    "id": "daejin",
