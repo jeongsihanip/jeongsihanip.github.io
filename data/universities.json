@@ -1996,19 +1996,20 @@
   {
    "id": "eulji",
    "name": "을지대학교",
-   "campus": "경기 성남·대전캠퍼스",
+   "campus": "경기 성남 · 의정부캠퍼스 · 대전캠퍼스",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 335명 · 2027학년도 총 1,154명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능 335 | 가군·나군·다군 분할모집",
+   "quota": "정시 정원 내 327명 = 가군 103(일반Ⅰ 51·Ⅱ 52) · 나군 199(일반Ⅰ 86·Ⅱ 113) · 다군 25(일반Ⅰ 10·Ⅱ 15) (수시 이월 전) · 일반전형Ⅰ 147 · 일반전형Ⅱ 180",
+   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) 18:00 · 서류 1. 14.(목) 17:00 · 최초합격 2. 5.(금) · 등록 2. 10.(수)~2. 12.(금)",
+   "summary": "수능 90+학생부 10(일반Ⅰ) · 수능 100(일반Ⅱ) | 자연 수학 40·영어 30·국어나 탐구 30 | 지역의사선발 신설",
    "noticeUrl": "https://admission.eulji.ac.kr/index.html?menuno=2750",
-   "pdfUrl": "",
-   "shortsUrl": "",
-   "region": "수도권"
+   "pdfUrl": "https://cdn013.negagea.net/dgsmidc/omr/seoul/web/univ_info2026/%EC%9D%84%EC%A7%80%EB%8C%80%ED%95%99%EA%B5%90/%EC%9D%84%EC%A7%80%EB%8C%80%ED%95%99%EA%B5%90_2027%ED%95%99%EB%85%84%EB%8F%84_%EC%A0%95%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95.pdf",
+   "shortsUrl": "https://youtube.com/shorts/rDwJJcBuU7Y",
+   "region": "수도권",
+   "updated": "2026-12-10"
   },
   {
    "id": "cha",
