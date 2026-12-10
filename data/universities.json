@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "channel": {
   "name": "정시한입",
   "handle": "@jeongsihanip",
@@ -1863,17 +1863,18 @@
   {
    "id": "yongin",
    "name": "용인대학교",
-   "campus": "경기 용인캠퍼스",
+   "campus": "경기 용인 (처인구)",
    "group": [
     "나군"
    ],
-   "quota": "정시 260명 · 2027학년도 총 1,393명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능 198 · 실기 62 | 나군",
-   "noticeUrl": "https://ipsi.yongin.ac.kr",
-   "pdfUrl": "",
-   "shortsUrl": "",
-   "region": "수도권"
+   "quota": "정시 정원 내 249명 = 일반학생 190 · 자율전공 56 · 경기실적·선수 3 (나군 단독, 수시 이월 전) · 정원 외 6명 포함 255명 · 2027 입학정원 1,262명",
+   "schedule": "원서 2027. 1. 4.(월) 10:00 ~ 1. 7.(목) 18:00 · 서류 1. 15.(금) 15:00 · 전형 1. 20.(수)~1. 21.(목) · 최초합격 1. 28.(목) 15:00 · 등록 2. 10.(수)~2. 12.(금)",
+   "summary": "수능 100%(500점)·수능최저 미적용 | 인문 국어 40·영어 30·탐구 30 | 자연 수학 40·영어 30·탐구 30 | 경찰행정 국어 30·수학 20·영어 30·탐구 20 | 예체능 국·수·영 중 1과목 60+탐구 40 | 2027 AI시스템반도체학과 신설·회화학과 실기 도입",
+   "noticeUrl": "https://ipsi.yongin.ac.kr/jungsi/guide.do",
+   "pdfUrl": "https://ipsi.yongin.ac.kr/ipsi/guide/jungsi/mo_jungsi_20261118_1537.pdf",
+   "shortsUrl": "https://youtube.com/shorts/QoxfTCW78sg",
+   "region": "수도권",
+   "updated": "2026-12-10"
   },
   {
    "id": "gangnam",
