@@ -1896,18 +1896,19 @@
   {
    "id": "anyang",
    "name": "안양대학교",
-   "campus": "경기 안양캠퍼스",
+   "campus": "경기 안양 (만안구) · 인천 강화",
    "group": [
     "나군",
     "다군"
    ],
-   "quota": "정시 179명 · 2027학년도 총 1,250명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능 159 · 실기 20 | 전형기간 자율모집 45명 | 나군·다군 분할모집",
-   "noticeUrl": "https://enter.anyang.ac.kr/10000012?bbs_seq=8824&mode=view",
-   "pdfUrl": "",
-   "shortsUrl": "",
-   "region": "수도권"
+   "quota": "정시 정원 내 171명 = 나군 75(수능 66·실기 9) · 다군 96(수능 88·실기 8) (수시 이월 전) · 수능 154 · 실기 17 · 입학정원 1,126명",
+   "schedule": "원서 2027. 1. 4.(월)~1. 7.(목) 18:00 · 서류 1. 4.~1. 13.(수) 17:00 · 실기 1. 23./1. 27.~1. 30. · 합격 2. 5.(금) · 등록 2. 10.(수)~2. 12.(금) 16:00",
+   "summary": "수능 100% 일괄합산·수능최저 미적용 | 인문 국어 40·영어 30·탐구 30, 자연 수학 40 | 미적분·기하 10% 가산 | 2027 AI학부 다군 신설 | 정원 내 171명 (수시 이월 전)",
+   "noticeUrl": "https://enter.anyang.ac.kr/10000017?bbs_seq=9202&mode=view",
+   "pdfUrl": "https://enter.anyang.ac.kr/files/enter/content/202609/acab0e3ca89db467c433a3ebdf1043ac.pdf",
+   "shortsUrl": "https://youtube.com/shorts/fyVV63E4cRo",
+   "region": "수도권",
+   "updated": "2026-12-11"
   },
   {
    "id": "sungkyul",
