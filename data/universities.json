@@ -1945,19 +1945,20 @@
   {
    "id": "hyupsung",
    "name": "협성대학교",
-   "campus": "경기 화성캠퍼스",
+   "campus": "경기 화성특례시 봉담 (단일 캠퍼스)",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 175명 · 2027학년도 총 1,079명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능 117 · 실기 58 | 가군·나군·다군 분할모집",
+   "quota": "정시 정원 내 309명 = 가 126 · 나 78 · 다 105 (수시 이월 전) · 수능 261 · 실기 48 · 입학정원 1,004명",
+   "schedule": "원서 2027. 1. 4.(월)~1. 7.(목) 18:00 · 서류 1. 11.(월) 15:00 · 합격 2. 5.(금) · 등록 2. 10.(수)~2. 12.(금)",
+   "summary": "수능 100% · 수능최저 미적용 | 국·수·영 상위 2과목 35+35 + 탐구 상위 1과목 30(백분위) | 2027 자율전공학부 2유형 신설",
    "noticeUrl": "https://iphak.uhs.ac.kr/jungsi/mojip.do",
-   "pdfUrl": "",
-   "shortsUrl": "",
-   "region": "수도권"
+   "pdfUrl": "https://iphak.uhs.ac.kr/file/pdfDown.pdf?ofn=%ED%98%91%EC%84%B1%EB%8C%80%ED%95%99%EA%B5%90+%EC%A0%95%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EB%82%B1%EC%9E%A5_%EC%B5%9C%EC%A2%85.pdf&sfn=20261117105344746_%ED%98%91%EC%84%B1%EB%8C%80%ED%95%99%EA%B5%90+%EC%A0%95%EC%8B%9C%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95_%EB%82%B1%EC%9E%A5_%EC%B5%9C%EC%A2%85.pdf",
+   "shortsUrl": "https://youtube.com/shorts/PB0xDWhCXCw",
+   "region": "수도권",
+   "updated": "2026-12-11"
   },
   {
    "id": "pyeongtaek",
