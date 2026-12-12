@@ -191,8 +191,8 @@
       "topPages": [
         {
           "path": "/",
-          "users": 76,
-          "views": 168
+          "users": 74,
+          "views": 166
         },
         {
           "path": "/u/suwon.html",
@@ -306,16 +306,6 @@
         },
         {
           "path": "/u/inu.html",
-          "users": 2,
-          "views": 3
-        },
-        {
-          "path": "/u/jbnu.html",
-          "users": 2,
-          "views": 2
-        },
-        {
-          "path": "/u/jnu.html",
           "users": 2,
           "views": 3
         },
@@ -450,7 +440,17 @@
           "views": 1
         },
         {
+          "path": "/u/jbnu.html",
+          "users": 1,
+          "views": 1
+        },
+        {
           "path": "/u/jeju.html",
+          "users": 1,
+          "views": 1
+        },
+        {
+          "path": "/u/jnu.html",
           "users": 1,
           "views": 1
         },
