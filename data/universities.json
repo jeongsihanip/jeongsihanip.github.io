@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "channel": {
   "name": "정시한입",
   "handle": "@jeongsihanip",
@@ -1984,19 +1984,20 @@
   {
    "id": "shinhan",
    "name": "신한대학교",
-   "campus": "경기 의정부·동두천캠퍼스",
+   "campus": "경기 의정부 (호암로 95) · 간호학과는 동두천 캠퍼스",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 257명 · 2027학년도 총 1,510명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능 209 · 실기 48 | 가군·나군·다군 분할모집",
-   "noticeUrl": "https://ipsi.shinhan.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": "",
-   "region": "수도권"
+   "quota": "정시 정원 내 243명 = 가군 46 · 나군 115 · 다군 82 (수능 207 · 실기 36, 수시 이월 전)",
+   "schedule": "2027. 1. 4.(월) 09:00 ~ 1. 7.(목) 23:59 · 합격 2. 2.~2. 5. 예정",
+   "summary": "수능 100%(일반전형 Ⅰ·Ⅱ·Ⅲ) · 실기 80+수능 20(실기우수자) | 수능최저 미적용 · 영어·한국사 9등급도 68점 | 2027 AI융합대학·K-CULTURE대학 신설",
+   "noticeUrl": "https://ipsi.shinhan.ac.kr/adm/info.do?cateId=2&bbsId=BBSMSTR_000000000051&relateImagePath=svis_2",
+   "pdfUrl": "https://ipsi.shinhan.ac.kr/adm/FileDown.do?atchFileId=FILE_000000000000080&fileSn=1",
+   "shortsUrl": "https://youtube.com/shorts/-PjGX9E0pM0",
+   "region": "수도권",
+   "updated": "2026-12-13"
   },
   {
    "id": "eulji",
