@@ -1932,18 +1932,19 @@
   {
    "id": "hanse",
    "name": "한세대학교",
-   "campus": "경기 군포캠퍼스",
+   "campus": "경기 군포 (당정동 · 단일 캠퍼스)",
    "group": [
     "가군",
     "다군"
    ],
-   "quota": "정시 176명 · 2027학년도 총 611명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능 110 · 실기 65 · 기타 1 | 가군·다군 분할모집",
-   "noticeUrl": "https://ipsi.hansei.ac.kr/view.do?no=1071",
-   "pdfUrl": "",
-   "shortsUrl": "",
-   "region": "수도권"
+   "quota": "정시 정원 내 169명 = 가군 159(수능 110 · 디자인 45 · 공연예술 4) · 다군 10(음악) (수능 110 · 실기 59, 수시 이월 전) · 정원 외 7 포함 정시 176명",
+   "schedule": "원서 2027. 1. 4.(월)~1. 7.(목) 18:00 · 서류 1. 12.(화) 17:00 · 실기 공연예술 1. 11.~15. · 디자인 1. 14. · 음악 1. 25.~29. · 합격 2. 5.(금) · 등록 2. 10.~2. 12.",
+   "summary": "수능 100%·수능최저 미적용 | 국·수 우수 1과목 40% + 영어 30% + 탐구 30%, 미적분·기하 5% 가산·한국사 최대 10점 | 디자인 수능 30+실기 70, 공연예술·음악 수능 20+실기 80 | 2027 IT학부 → 첨단융합학부",
+   "noticeUrl": "https://ipsi.hansei.ac.kr/view.do?no=1077",
+   "pdfUrl": "https://ipsi.hansei.ac.kr/cmm/file/downFile.do?prgrmFileId=MBP_-L7a_AaD0hrhHRaJ1A&prgrmFileSn=0",
+   "shortsUrl": "https://youtube.com/shorts/12-hsddeDlI",
+   "region": "수도권",
+   "updated": "2026-12-13"
   },
   {
    "id": "hyupsung",
