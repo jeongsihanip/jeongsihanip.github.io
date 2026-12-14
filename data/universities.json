@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "channel": {
   "name": "정시한입",
   "handle": "@jeongsihanip",
@@ -639,19 +639,20 @@
   {
    "id": "seoultech",
    "name": "서울과학기술대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울 노원 (공릉동 · 단일 캠퍼스)",
    "region": "서울",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 정원 내 768명 (가 304 · 나 403 · 다 61)",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목)",
-   "summary": "수능 100% 중심 | 가·나·다군 모집 | 공학계열 비중 큼",
-   "noticeUrl": "https://admission.seoultech.ac.kr/",
-   "pdfUrl": "",
-   "shortsUrl": ""
+   "quota": "정시 정원 내 768명 = 가군 304 · 나군 403(수능 277 + 실기 126) · 다군 61 (수시 이월 전) · 입학정원 2,269명 + 정원 외 246명",
+   "schedule": "원서 2027. 1. 4.(월) 10:00~1. 7.(목) 18:00 · 등기 서류 1. 11.(월) 18:00 · 1단계(실기) 1. 13.(수) · 실기 1. 21.(목) · 최초합격 2. 5.(금) 14:00 · 등록 2. 10.~2. 12. 14:00 · 충원 1차 2. 12.~5차 2. 17.",
+   "summary": "수능 100%(1,000점) | 자연 국 20·수 35·영 20·탐 25 / 인문 국 30·수 25·영 20·탐 25 | 표준점수를 전국 최고점 대비 비율로 환산, 영어는 등급 가상표준점수·한국사 감산 | 조형대학·스포츠과학은 실기전형 병행(1단계 600%) | 2027 양자융합물리학과 신설 · ST자유전공학부 자연/인문 분리",
+   "noticeUrl": "https://admission.seoultech.ac.kr/cms/FR_BBS_CON/BoardView.do?SITE_NO=2&MENU_ID=380&BOARD_SEQ=3&CONTENTS_NO=5&BBS_SEQ=534",
+   "pdfUrl": "https://admission.seoultech.ac.kr/ajaxfile/CMN_SVC/FileView.do?GBN=X12&SITE_NO=2&MENU_NO=210&CONTENTS_NO=1&TYPE_CODE=C0601",
+   "shortsUrl": "https://youtube.com/shorts/98jzO9hR7EE",
+   "updated": "2026-12-14"
   },
   {
    "id": "kw",
