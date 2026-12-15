@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "channel": {
   "name": "정시한입",
   "handle": "@jeongsihanip",
@@ -2907,19 +2907,20 @@
   {
    "id": "skhu",
    "name": "성공회대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울 구로 (항동 · 단일 캠퍼스)",
    "group": [
     "가군",
     "나군",
     "다군"
    ],
-   "quota": "정시 75명 · 2027학년도 총 547명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능 75 | 전형기간 자율모집 10명 | 가군·나군·다군 분할모집",
-   "noticeUrl": "https://enter.skhu.ac.kr/enter/5787/subview.do",
-   "pdfUrl": "https://enter.skhu.ac.kr/viewer/enter/52/fileDown1/fileDownload.do",
-   "shortsUrl": "",
-   "region": "서울"
+   "quota": "정시 정원 내 75명 = 가군 19(자유전공학부) · 나군 25 · 다군 31 (수시 이월 전) · 특별전형은 수시 미충원 이월 후 확정 · 입학정원 500명",
+   "schedule": "원서 2027. 1. 4.(월) 10:00~1. 7.(목) 18:00 · 서류 1. 5.~1. 13.(수) 17:00 · 합격 2. 4.(목) 16:00 · 등록 2. 10.~2. 12. 16:00 · 충원 2. 13.~2. 17. · 최종 충원 등록 2. 18.(목)",
+   "summary": "수능 100%(500점) | 특별전형(나·다군) 학생부교과 100% | 영어 33.3% + 국·수 중 1과목 33.4% + 탐구 1과목 33.3%(백분위) + 한국사 가산 | 미래융합·소프트웨어융합 수학 10% 가산 | 수능최저 미적용 | 6개 학부 + 자유전공(15개 전공) 광역 모집",
+   "noticeUrl": "https://enter.skhu.ac.kr/bbs/enter/89/60528/artclView.do",
+   "pdfUrl": "https://enter.skhu.ac.kr/bbs/enter/89/25177/download.do",
+   "shortsUrl": "https://youtube.com/shorts/iNusV7WI_Mw",
+   "region": "서울",
+   "updated": "2026-12-15"
   },
   {
    "id": "swcatholic",
