@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "channel": {
   "name": "정시한입",
   "handle": "@jeongsihanip",
@@ -2689,17 +2689,18 @@
   {
    "id": "methodist",
    "name": "감리교신학대학교",
-   "campus": "서울캠퍼스",
+   "campus": "서울 서대문 (냉천동 · 단일 캠퍼스)",
    "group": [
     "나군"
    ],
-   "quota": "정시 22명 · 2027학년도 총 190명 중",
-   "schedule": "2027. 1. 4.(월) ~ 1. 7.(목) (정시 원서접수 공통기간, 마감시각 대학별 상이)",
-   "summary": "수능 22 | 나군",
-   "noticeUrl": "http://www.mtu.ac.kr/mtu/contents/view.do?mId=180",
-   "pdfUrl": "http://www.mtu.ac.kr/mtu/file/2027_hakbuj_info.pdf",
-   "shortsUrl": "",
-   "region": "서울"
+   "quota": "정시 나군 정원 내 22명 = 신학부 단일 (수시 이월 전) · 정원 외 농어촌·기초생활수급권자 및 차상위는 수시 미충원 이월 인원만 · 재외국민·외국인 별도 모집요강",
+   "schedule": "원서 2027. 1. 4.(월) 10:00~1. 7.(목) 17:00 · 서류 1. 8.(금) 17:00 도착 · 면접 1. 19.(화) 14:00 신석구목사기념관 · 합격자 발표 1. 28.(목) 11:00 · 등록 2. 10.~2. 12. · 충원 합격자 발표 2. 17.(수) 18:00까지 · 충원 등록 마감 2. 18.(목) 22:00까지",
+   "summary": "수능 80%(800점) + 면접 20%(200점) = 1,000점 일괄합산 | 국어 40 · 영어 40 · 탐구(최고 1과목) 20 · 백분위, 수학 미반영 | 영어 1등급 95 → 9등급 15 · 한국사 응시 필수 | 수능최저 미적용 | 지원 자격: 고교 졸업(예정) + 기독교 세례 | 2027 정시 정원 내 71명→22명 · 정원 외는 수시 미충원 이월",
+   "noticeUrl": "https://www.mtu.ac.kr/mtu/contents/view.do?mId=180",
+   "pdfUrl": "https://www.mtu.ac.kr/mtu/file/2027_hakbuj_info.pdf",
+   "shortsUrl": "https://youtube.com/shorts/hRiPzSDAPuY",
+   "region": "서울",
+   "updated": "2026-12-16"
   },
   {
    "id": "kangseo",
