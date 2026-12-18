@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-18T08:50:00+09:00",
-  "updatedAtLabel": "2026-12-18 08:50 (KST)",
+  "updatedAt": "2026-12-19T08:50:00+09:00",
+  "updatedAtLabel": "2026-12-19 08:50 (KST)",
   "source": {
-    "youtube": "YouTube 공개 채널·Shorts 페이지 직접 확인 (실측, 2026-12-18 08:32~08:37 KST)",
-    "website": "Google Analytics 4 탐색 보고서 직접 확인 (정시한입 G-MZ5B4J0HXY · 수시한입 G-S9MYLSQM1V, 11/21~12/17 조회 · 실측 11/21~12/17, 보고 시간대 GMT+9)"
+    "youtube": "YouTube 공개 채널·Shorts 페이지 직접 확인 (실측, 2026-12-19 08:35~08:39 KST)",
+    "website": "Google Analytics 4 탐색 보고서 직접 확인 (정시한입 G-MZ5B4J0HXY · 수시한입 G-S9MYLSQM1V, 11/21~12/18 조회 · 실측 11/21~12/18, 보고 시간대 GMT+9)"
   },
   "summary": {
-    "websiteVisitors": 287,
-    "pageviews": 681,
-    "websitePeriodLabel": "11/21~12/17",
-    "youtubeViews": 97199,
+    "websiteVisitors": 318,
+    "pageviews": 744,
+    "websitePeriodLabel": "11/21~12/18",
+    "youtubeViews": 99011,
     "subscribers": 26,
     "videoCount": 142,
-    "likes": 142,
+    "likes": 144,
     "status": {
       "website": "live",
       "youtube": "live"
     },
-    "websiteNote": "GA4 실측 11/21~12/17(대한민국 시간) · 두 사이트 단순 합계라 같은 사람이 양쪽을 방문하면 두 번 집계됩니다. 12/18(당일)은 아직 집계 중이라 다음 갱신에 반영됩니다. 정시한입은 12/17에 17명·22회로 전날(20명·37회)보다 조금 줄었고, 이 기간 AI 어시스턴트(ChatGPT·Gemini) 경유 유입이 130명·256조회(46%)로 가장 많았습니다. 수시한입은 12/17에 방문이 없었습니다(12/16 4명·8회).",
+    "websiteNote": "GA4 실측 11/21~12/18(대한민국 시간) · 두 사이트 단순 합계라 같은 사람이 양쪽을 방문하면 두 번 집계됩니다. 12/19(당일)은 아직 집계 중이라 다음 갱신에 반영됩니다. 정시한입은 12/18에 31명·62회로 전날(17명·22회)보다 크게 늘었고, 이 기간 AI 어시스턴트(ChatGPT·Gemini) 경유 유입이 151명·298조회(48%)로 가장 많았습니다. 수시한입은 12/18에 1명·1회였습니다(12/17 0명).",
     "youtubeNote": "공개 영상 조회수 합계 기준입니다. YouTube Studio의 채널 총 조회수와는 다를 수 있습니다.",
     "subscribersNote": "YouTube 공개 채널에 표시되는 구독자 수입니다(정시한입 14명 · 수시한입 12명)."
   },
@@ -31,13 +31,13 @@
       "universityCount": 196,
       "status": "live",
       "statusLabel": "GA4 실측",
-      "source": "GA4 G-MZ5B4J0HXY · 11/21~12/17",
-      "visitors": 250,
-      "pageviews": 562,
-      "periodLabel": "2026-11-21 ~ 2026-12-17 (KST)",
-      "latestDate": "12-17",
-      "pendingDate": "12-18",
-      "pendingNote": "12/18(당일)은 아직 집계가 진행 중이라 마지막 집계일(12/17)까지만 반영했습니다. 오늘 방문분은 다음 갱신에 반영됩니다.",
+      "source": "GA4 G-MZ5B4J0HXY · 11/21~12/18",
+      "visitors": 280,
+      "pageviews": 624,
+      "periodLabel": "2026-11-21 ~ 2026-12-18 (KST)",
+      "latestDate": "12-18",
+      "pendingDate": "12-19",
+      "pendingNote": "12/19(당일)은 아직 집계가 진행 중이라 마지막 집계일(12/18)까지만 반영했습니다. 오늘 방문분은 다음 갱신에 반영됩니다.",
       "daily": [
         {
           "date": "11-21",
@@ -173,32 +173,43 @@
           "date": "12-17",
           "visitors": 17,
           "pageviews": 22
+        },
+        {
+          "date": "12-18",
+          "visitors": 31,
+          "pageviews": 62
         }
       ],
       "trafficSources": [
         {
           "name": "AI 어시스턴트(AI Assistant)",
-          "users": 130,
-          "pageviews": 256,
-          "value": 46
-        },
-        {
-          "name": "직접 방문(Direct)",
-          "users": 113,
-          "pageviews": 269,
+          "users": 151,
+          "pageviews": 298,
           "value": 48
         },
         {
+          "name": "직접 방문(Direct)",
+          "users": 117,
+          "pageviews": 278,
+          "value": 45
+        },
+        {
           "name": "검색(Organic Search)",
-          "users": 5,
-          "pageviews": 7,
-          "value": 1
+          "users": 7,
+          "pageviews": 10,
+          "value": 2
         },
         {
           "name": "미분류(Unassigned)",
-          "users": 3,
+          "users": 6,
           "pageviews": 10,
           "value": 2
+        },
+        {
+          "name": "추천(Referral)",
+          "users": 4,
+          "pageviews": 8,
+          "value": 1
         },
         {
           "name": "SNS(Organic Social)",
@@ -216,13 +227,18 @@
       "topPages": [
         {
           "path": "/",
-          "users": 136,
-          "views": 279
+          "users": 153,
+          "views": 309
         },
         {
           "path": "/u/suwon.html",
-          "users": 15,
-          "views": 19
+          "users": 19,
+          "views": 23
+        },
+        {
+          "path": "/u/knu.html",
+          "users": 9,
+          "views": 9
         },
         {
           "path": "/u/pusan.html",
@@ -230,9 +246,9 @@
           "views": 9
         },
         {
-          "path": "/u/knu.html",
+          "path": "/u/inha.html",
           "users": 8,
-          "views": 8
+          "views": 9
         },
         {
           "path": "/u/seoultech.html",
@@ -260,6 +276,16 @@
           "views": 5
         },
         {
+          "path": "/u/kangwon.html",
+          "users": 5,
+          "views": 7
+        },
+        {
+          "path": "/u/knut.html",
+          "users": 5,
+          "views": 13
+        },
+        {
           "path": "/u/pknu.html",
           "users": 5,
           "views": 5
@@ -275,9 +301,9 @@
           "views": 4
         },
         {
-          "path": "/u/kangwon.html",
+          "path": "/u/hknu.html",
           "users": 4,
-          "views": 5
+          "views": 4
         },
         {
           "path": "/u/kmu.html",
@@ -293,6 +319,21 @@
           "path": "/u/mju.html",
           "users": 4,
           "views": 4
+        },
+        {
+          "path": "/u/ajou.html",
+          "users": 3,
+          "views": 3
+        },
+        {
+          "path": "/u/anyang.html",
+          "users": 3,
+          "views": 3
+        },
+        {
+          "path": "/u/catholic.html",
+          "users": 3,
+          "views": 5
         },
         {
           "path": "/u/cju.html",
@@ -315,11 +356,6 @@
           "views": 7
         },
         {
-          "path": "/u/inha.html",
-          "users": 3,
-          "views": 3
-        },
-        {
           "path": "/u/jbnu.html",
           "users": 3,
           "views": 3
@@ -328,11 +364,6 @@
           "path": "/u/jnu.html",
           "users": 3,
           "views": 4
-        },
-        {
-          "path": "/u/knut.html",
-          "users": 3,
-          "views": 5
         },
         {
           "path": "/u/kunsan.html",
@@ -350,19 +381,14 @@
           "views": 3
         },
         {
-          "path": "/u/ajou.html",
-          "users": 2,
-          "views": 2
+          "path": "/u/tue.html",
+          "users": 3,
+          "views": 5
         },
         {
-          "path": "/u/anyang.html",
+          "path": "/u/chugye.html",
           "users": 2,
           "views": 2
-        },
-        {
-          "path": "/u/catholic.html",
-          "users": 2,
-          "views": 3
         },
         {
           "path": "/u/daejin.html",
@@ -408,11 +434,6 @@
           "path": "/u/hanyang-erica.html",
           "users": 2,
           "views": 3
-        },
-        {
-          "path": "/u/hknu.html",
-          "users": 2,
-          "views": 2
         },
         {
           "path": "/u/hwasung.html",
@@ -475,11 +496,6 @@
           "views": 2
         },
         {
-          "path": "/u/tue.html",
-          "users": 2,
-          "views": 2
-        },
-        {
           "path": "/u/yongin.html",
           "users": 2,
           "views": 2
@@ -491,11 +507,6 @@
         },
         {
           "path": "/u/cha.html",
-          "users": 1,
-          "views": 1
-        },
-        {
-          "path": "/u/chugye.html",
           "users": 1,
           "views": 1
         },
@@ -655,6 +666,11 @@
           "views": 1
         },
         {
+          "path": "/u/sunchon.html",
+          "users": 1,
+          "views": 1
+        },
+        {
           "path": "/u/sungkyul.html",
           "users": 1,
           "views": 1
@@ -698,12 +714,12 @@
       "url": "https://www.youtube.com/@jeongsihanip",
       "subscribers": 14,
       "subscribersStatus": "public",
-      "totalViews": 52244,
-      "likes": 94,
+      "totalViews": 53408,
+      "likes": 95,
       "videoCount": 71,
       "schedule": "매일 15:00 · 19:00 · 22:00 (하루 3편)",
-      "nextUp": "업로드 스케줄이 일시정지된 상태입니다 (12-16 20:39~ · 12-18 08:37 기준 새 영상 없음)",
-      "checkedAt": "2026-12-18T08:37:00+09:00",
+      "nextUp": "업로드 스케줄이 일시정지된 상태입니다 (12-16 20:39~ · 12-19 08:39 기준 새 영상 없음)",
+      "checkedAt": "2026-12-19T08:39:00+09:00",
       "viewsNote": "영상 페이지 '조회수' 실측값 기준.",
       "videos": [
         {
@@ -714,7 +730,7 @@
           "publishedLabel": "12월 16일 18:55",
           "url": "https://www.youtube.com/shorts/dwm_jqdHfnE",
           "durationSec": 48,
-          "views": 74,
+          "views": 79,
           "likes": 0
         },
         {
@@ -725,7 +741,7 @@
           "publishedLabel": "12월 16일 14:43",
           "url": "https://www.youtube.com/shorts/hRiPzSDAPuY",
           "durationSec": 48,
-          "views": 81,
+          "views": 88,
           "likes": 0
         },
         {
@@ -736,7 +752,7 @@
           "publishedLabel": "12월 15일 21:41",
           "url": "https://www.youtube.com/shorts/qVJHaV2Jc3w",
           "durationSec": 46,
-          "views": 137,
+          "views": 147,
           "likes": 0
         },
         {
@@ -747,7 +763,7 @@
           "publishedLabel": "12월 15일 18:38",
           "url": "https://www.youtube.com/shorts/N6BOX3ztyug",
           "durationSec": 45,
-          "views": 75,
+          "views": 85,
           "likes": 0
         },
         {
@@ -758,7 +774,7 @@
           "publishedLabel": "12월 15일 14:45",
           "url": "https://www.youtube.com/shorts/iNusV7WI_Mw",
           "durationSec": 46,
-          "views": 70,
+          "views": 78,
           "likes": 0
         },
         {
@@ -769,7 +785,7 @@
           "publishedLabel": "12월 14일 21:42",
           "url": "https://www.youtube.com/shorts/pmvzhX3Eb8w",
           "durationSec": 48,
-          "views": 104,
+          "views": 147,
           "likes": 0
         },
         {
@@ -780,7 +796,7 @@
           "publishedLabel": "12월 14일 18:52",
           "url": "https://www.youtube.com/shorts/5Ii1Q7iosP8",
           "durationSec": 47,
-          "views": 176,
+          "views": 190,
           "likes": 0
         },
         {
@@ -791,7 +807,7 @@
           "publishedLabel": "12월 14일 14:42",
           "url": "https://www.youtube.com/shorts/98jzO9hR7EE",
           "durationSec": 47,
-          "views": 93,
+          "views": 120,
           "likes": 0
         },
         {
@@ -802,7 +818,7 @@
           "publishedLabel": "12월 13일 21:47",
           "url": "https://www.youtube.com/shorts/qSDBMSjoLnw",
           "durationSec": 47,
-          "views": 153,
+          "views": 155,
           "likes": 0
         },
         {
@@ -813,7 +829,7 @@
           "publishedLabel": "12월 13일 18:42",
           "url": "https://www.youtube.com/shorts/12-hsddeDlI",
           "durationSec": 48,
-          "views": 189,
+          "views": 208,
           "likes": 0
         },
         {
@@ -824,7 +840,7 @@
           "publishedLabel": "12월 13일 14:36",
           "url": "https://www.youtube.com/shorts/-PjGX9E0pM0",
           "durationSec": 48,
-          "views": 554,
+          "views": 610,
           "likes": 1
         },
         {
@@ -835,8 +851,8 @@
           "publishedLabel": "12월 12일 21:45",
           "url": "https://www.youtube.com/shorts/IoJOmnTmpxg",
           "durationSec": 48,
-          "views": 1024,
-          "likes": 2
+          "views": 1056,
+          "likes": 3
         },
         {
           "id": "dW-KrzIrBgM",
@@ -846,7 +862,7 @@
           "publishedLabel": "12월 12일 18:41",
           "url": "https://www.youtube.com/shorts/dW-KrzIrBgM",
           "durationSec": 48,
-          "views": 297,
+          "views": 300,
           "likes": 0
         },
         {
@@ -857,7 +873,7 @@
           "publishedLabel": "12월 12일 14:38",
           "url": "https://www.youtube.com/shorts/08qb0LoNTFs",
           "durationSec": 47,
-          "views": 237,
+          "views": 253,
           "likes": 0
         },
         {
@@ -868,7 +884,7 @@
           "publishedLabel": "12월 11일 21:46",
           "url": "https://www.youtube.com/shorts/fyVV63E4cRo",
           "durationSec": 47,
-          "views": 226,
+          "views": 241,
           "likes": 0
         },
         {
@@ -879,7 +895,7 @@
           "publishedLabel": "12월 11일 18:44",
           "url": "https://www.youtube.com/shorts/PB0xDWhCXCw",
           "durationSec": 46,
-          "views": 242,
+          "views": 258,
           "likes": 0
         },
         {
@@ -890,7 +906,7 @@
           "publishedLabel": "12월 11일 14:37",
           "url": "https://www.youtube.com/shorts/cfjrWlLPIGg",
           "durationSec": 43,
-          "views": 214,
+          "views": 226,
           "likes": 1
         },
         {
@@ -901,7 +917,7 @@
           "publishedLabel": "12월 10일 21:49",
           "url": "https://www.youtube.com/shorts/s0-oE87M9io",
           "durationSec": 45,
-          "views": 121,
+          "views": 133,
           "likes": 0
         },
         {
@@ -912,7 +928,7 @@
           "publishedLabel": "12월 10일 18:44",
           "url": "https://www.youtube.com/shorts/rDwJJcBuU7Y",
           "durationSec": 46,
-          "views": 237,
+          "views": 260,
           "likes": 0
         },
         {
@@ -923,7 +939,7 @@
           "publishedLabel": "12월 10일 14:50",
           "url": "https://www.youtube.com/shorts/QoxfTCW78sg",
           "durationSec": 44,
-          "views": 248,
+          "views": 261,
           "likes": 0
         },
         {
@@ -934,7 +950,7 @@
           "publishedLabel": "12월 9일 21:49",
           "url": "https://www.youtube.com/shorts/IZDJ2vVvTZc",
           "durationSec": 43,
-          "views": 1271,
+          "views": 1274,
           "likes": 0
         },
         {
@@ -945,7 +961,7 @@
           "publishedLabel": "12월 9일 18:39",
           "url": "https://www.youtube.com/shorts/1rPR5odZmGQ",
           "durationSec": 46,
-          "views": 1183,
+          "views": 1211,
           "likes": 0
         },
         {
@@ -956,7 +972,7 @@
           "publishedLabel": "12월 9일 14:46",
           "url": "https://www.youtube.com/shorts/zqMyl9ZPxv0",
           "durationSec": 47,
-          "views": 197,
+          "views": 230,
           "likes": 0
         },
         {
@@ -967,7 +983,7 @@
           "publishedLabel": "12월 8일 22:14",
           "url": "https://www.youtube.com/shorts/JEljWbJ5bnk",
           "durationSec": 48,
-          "views": 319,
+          "views": 333,
           "likes": 0
         },
         {
@@ -978,7 +994,7 @@
           "publishedLabel": "12월 8일 18:52",
           "url": "https://www.youtube.com/shorts/44SBZKWlGG4",
           "durationSec": 47,
-          "views": 111,
+          "views": 116,
           "likes": 0
         },
         {
@@ -989,7 +1005,7 @@
           "publishedLabel": "12월 8일 14:50",
           "url": "https://www.youtube.com/shorts/qZaru7WPkM0",
           "durationSec": 48,
-          "views": 337,
+          "views": 343,
           "likes": 0
         },
         {
@@ -1000,7 +1016,7 @@
           "publishedLabel": "12월 7일 21:50",
           "url": "https://www.youtube.com/shorts/OSoHt8TNbmQ",
           "durationSec": 47,
-          "views": 241,
+          "views": 247,
           "likes": 0
         },
         {
@@ -1011,7 +1027,7 @@
           "publishedLabel": "12월 7일 18:51",
           "url": "https://www.youtube.com/shorts/ka9HDEFdZIA",
           "durationSec": 47,
-          "views": 400,
+          "views": 410,
           "likes": 0
         },
         {
@@ -1022,7 +1038,7 @@
           "publishedLabel": "12월 7일 15:07",
           "url": "https://www.youtube.com/shorts/MBzzOyE093k",
           "durationSec": 48,
-          "views": 583,
+          "views": 634,
           "likes": 0
         },
         {
@@ -1033,7 +1049,7 @@
           "publishedLabel": "12월 6일 21:51",
           "url": "https://www.youtube.com/shorts/D9OzkccUIDA",
           "durationSec": 48,
-          "views": 162,
+          "views": 167,
           "likes": 1
         },
         {
@@ -1044,7 +1060,7 @@
           "publishedLabel": "12월 6일 18:46",
           "url": "https://www.youtube.com/shorts/sVsuXIDn6AQ",
           "durationSec": 48,
-          "views": 359,
+          "views": 370,
           "likes": 2
         },
         {
@@ -1055,7 +1071,7 @@
           "publishedLabel": "12월 6일 14:55",
           "url": "https://www.youtube.com/shorts/PocEt7x1-4Q",
           "durationSec": 46,
-          "views": 1049,
+          "views": 1059,
           "likes": 1
         },
         {
@@ -1066,7 +1082,7 @@
           "publishedLabel": "12월 5일 21:46",
           "url": "https://www.youtube.com/shorts/-y9bhXfrklI",
           "durationSec": 48,
-          "views": 292,
+          "views": 307,
           "likes": 0
         },
         {
@@ -1077,7 +1093,7 @@
           "publishedLabel": "12월 5일 18:50",
           "url": "https://www.youtube.com/shorts/kk-hK6QxZWY",
           "durationSec": 47,
-          "views": 1144,
+          "views": 1169,
           "likes": 2
         },
         {
@@ -1088,7 +1104,7 @@
           "publishedLabel": "12월 5일 15:12",
           "url": "https://www.youtube.com/shorts/BB4Yw3k706Q",
           "durationSec": 48,
-          "views": 904,
+          "views": 914,
           "likes": 1
         },
         {
@@ -1099,7 +1115,7 @@
           "publishedLabel": "12월 4일 21:55",
           "url": "https://www.youtube.com/shorts/FqEB7rjD-7E",
           "durationSec": 48,
-          "views": 386,
+          "views": 392,
           "likes": 0
         },
         {
@@ -1110,7 +1126,7 @@
           "publishedLabel": "12월 4일 18:51",
           "url": "https://www.youtube.com/shorts/BJhbTtIVva0",
           "durationSec": 47,
-          "views": 464,
+          "views": 493,
           "likes": 2
         },
         {
@@ -1121,7 +1137,7 @@
           "publishedLabel": "12월 4일 14:51",
           "url": "https://www.youtube.com/shorts/ehJ4FEJlU68",
           "durationSec": 48,
-          "views": 1229,
+          "views": 1257,
           "likes": 1
         },
         {
@@ -1132,7 +1148,7 @@
           "publishedLabel": "12월 3일 18:51",
           "url": "https://www.youtube.com/shorts/PMM2sKtKBTE",
           "durationSec": 47,
-          "views": 334,
+          "views": 337,
           "likes": 1
         },
         {
@@ -1143,7 +1159,7 @@
           "publishedLabel": "12월 3일 14:59",
           "url": "https://www.youtube.com/shorts/R4SvICrjYhI",
           "durationSec": 47,
-          "views": 202,
+          "views": 203,
           "likes": 0
         },
         {
@@ -1154,7 +1170,7 @@
           "publishedLabel": "12월 2일 19:00",
           "url": "https://www.youtube.com/shorts/-W_BUyxTOxk",
           "durationSec": 48,
-          "views": 177,
+          "views": 185,
           "likes": 0
         },
         {
@@ -1165,7 +1181,7 @@
           "publishedLabel": "12월 2일 14:54",
           "url": "https://www.youtube.com/shorts/IPa6IDpeTGU",
           "durationSec": 48,
-          "views": 177,
+          "views": 179,
           "likes": 0
         },
         {
@@ -1176,7 +1192,7 @@
           "publishedLabel": "12월 1일 22:10",
           "url": "https://www.youtube.com/shorts/0GNbwSX9Uls",
           "durationSec": 48,
-          "views": 426,
+          "views": 439,
           "likes": 1
         },
         {
@@ -1187,7 +1203,7 @@
           "publishedLabel": "12월 1일 19:17",
           "url": "https://www.youtube.com/shorts/UuRY_Y7_DoQ",
           "durationSec": 48,
-          "views": 391,
+          "views": 399,
           "likes": 1
         },
         {
@@ -1209,7 +1225,7 @@
           "publishedLabel": "11월 30일 19:17",
           "url": "https://www.youtube.com/shorts/6Q1DQFEsGQQ",
           "durationSec": 46,
-          "views": 287,
+          "views": 293,
           "likes": 0
         },
         {
@@ -1220,7 +1236,7 @@
           "publishedLabel": "11월 30일 15:05",
           "url": "https://www.youtube.com/shorts/SSoewLy6eHE",
           "durationSec": 47,
-          "views": 306,
+          "views": 315,
           "likes": 0
         },
         {
@@ -1231,7 +1247,7 @@
           "publishedLabel": "11월 29일 21:56",
           "url": "https://www.youtube.com/shorts/0DmB4pfHrzw",
           "durationSec": 48,
-          "views": 767,
+          "views": 768,
           "likes": 0
         },
         {
@@ -1242,7 +1258,7 @@
           "publishedLabel": "11월 29일 19:00",
           "url": "https://www.youtube.com/shorts/MvbZWR1Q1-k",
           "durationSec": 48,
-          "views": 796,
+          "views": 805,
           "likes": 0
         },
         {
@@ -1253,7 +1269,7 @@
           "publishedLabel": "11월 29일 15:10",
           "url": "https://www.youtube.com/shorts/6A6sVFy35F4",
           "durationSec": 44,
-          "views": 730,
+          "views": 737,
           "likes": 1
         },
         {
@@ -1264,7 +1280,7 @@
           "publishedLabel": "11월 28일 22:07",
           "url": "https://www.youtube.com/shorts/zwCQ75CIdyI",
           "durationSec": 48,
-          "views": 1494,
+          "views": 1515,
           "likes": 1
         },
         {
@@ -1275,7 +1291,7 @@
           "publishedLabel": "11월 28일 19:01",
           "url": "https://www.youtube.com/shorts/ABt84F1C2K4",
           "durationSec": 48,
-          "views": 1210,
+          "views": 1222,
           "likes": 0
         },
         {
@@ -1286,7 +1302,7 @@
           "publishedLabel": "11월 28일 14:50",
           "url": "https://www.youtube.com/shorts/y8yeil2o2qc",
           "durationSec": 48,
-          "views": 1389,
+          "views": 1422,
           "likes": 2
         },
         {
@@ -1297,7 +1313,7 @@
           "publishedLabel": "11월 27일 22:03",
           "url": "https://www.youtube.com/shorts/3lQnP53OZn4",
           "durationSec": 45,
-          "views": 1823,
+          "views": 1891,
           "likes": 3
         },
         {
@@ -1308,7 +1324,7 @@
           "publishedLabel": "11월 27일 19:08",
           "url": "https://www.youtube.com/shorts/8rmHcjH9p6A",
           "durationSec": 48,
-          "views": 805,
+          "views": 814,
           "likes": 0
         },
         {
@@ -1319,7 +1335,7 @@
           "publishedLabel": "11월 27일 15:09",
           "url": "https://www.youtube.com/shorts/M3M6wHsq9cs",
           "durationSec": 48,
-          "views": 1097,
+          "views": 1152,
           "likes": 5
         },
         {
@@ -1330,7 +1346,7 @@
           "publishedLabel": "11월 26일 22:00",
           "url": "https://www.youtube.com/shorts/gw0V0EQQMHg",
           "durationSec": 48,
-          "views": 880,
+          "views": 904,
           "likes": 4
         },
         {
@@ -1341,7 +1357,7 @@
           "publishedLabel": "11월 26일 18:59",
           "url": "https://www.youtube.com/shorts/p43zabgaBx8",
           "durationSec": 48,
-          "views": 746,
+          "views": 750,
           "likes": 2
         },
         {
@@ -1352,7 +1368,7 @@
           "publishedLabel": "11월 26일 15:15",
           "url": "https://www.youtube.com/shorts/PSoS75hlTPQ",
           "durationSec": 48,
-          "views": 1241,
+          "views": 1249,
           "likes": 1
         },
         {
@@ -1363,7 +1379,7 @@
           "publishedLabel": "11월 25일 22:10",
           "url": "https://www.youtube.com/shorts/3pHg7OyFk3A",
           "durationSec": 45,
-          "views": 1703,
+          "views": 1737,
           "likes": 5
         },
         {
@@ -1374,7 +1390,7 @@
           "publishedLabel": "11월 25일 18:46",
           "url": "https://www.youtube.com/shorts/G8OCmoTH2G4",
           "durationSec": 47,
-          "views": 1461,
+          "views": 1469,
           "likes": 7
         },
         {
@@ -1385,7 +1401,7 @@
           "publishedLabel": "11월 25일 14:55",
           "url": "https://www.youtube.com/shorts/T0PAJUde6Yw",
           "durationSec": 48,
-          "views": 2124,
+          "views": 2185,
           "likes": 6
         },
         {
@@ -1396,7 +1412,7 @@
           "publishedLabel": "11월 24일 14:54",
           "url": "https://www.youtube.com/shorts/ZHU2ymHQEMs",
           "durationSec": 46,
-          "views": 1815,
+          "views": 1847,
           "likes": 6
         },
         {
@@ -1407,7 +1423,7 @@
           "publishedLabel": "11월 23일 18:50",
           "url": "https://www.youtube.com/shorts/rJaG_ILOg7o",
           "durationSec": 44,
-          "views": 2234,
+          "views": 2251,
           "likes": 8
         },
         {
@@ -1418,7 +1434,7 @@
           "publishedLabel": "11월 23일 14:44",
           "url": "https://www.youtube.com/shorts/DdLgMZTDmxk",
           "durationSec": 48,
-          "views": 2176,
+          "views": 2204,
           "likes": 6
         },
         {
@@ -1429,7 +1445,7 @@
           "publishedLabel": "11월 22일 21:55",
           "url": "https://www.youtube.com/shorts/VkD-XGPpDlM",
           "durationSec": 47,
-          "views": 1522,
+          "views": 1528,
           "likes": 3
         },
         {
@@ -1440,7 +1456,7 @@
           "publishedLabel": "11월 22일 18:56",
           "url": "https://www.youtube.com/shorts/rSndw3LGEPo",
           "durationSec": 47,
-          "views": 1410,
+          "views": 1415,
           "likes": 1
         },
         {
@@ -1451,7 +1467,7 @@
           "publishedLabel": "11월 22일 14:55",
           "url": "https://www.youtube.com/shorts/kaPeaNozlAQ",
           "durationSec": 43,
-          "views": 1646,
+          "views": 1651,
           "likes": 2
         },
         {
@@ -1462,7 +1478,7 @@
           "publishedLabel": "11월 21일 20:48",
           "url": "https://www.youtube.com/shorts/CEXIYJlHe40",
           "durationSec": 44,
-          "views": 1572,
+          "views": 1574,
           "likes": 3
         },
         {
@@ -1473,7 +1489,7 @@
           "publishedLabel": "11월 21일 18:02",
           "url": "https://www.youtube.com/shorts/p5DjyAgTPG0",
           "durationSec": 48,
-          "views": 2200,
+          "views": 2220,
           "likes": 5
         },
         {
@@ -1484,7 +1500,7 @@
           "publishedLabel": "11월 21일 15:11",
           "url": "https://www.youtube.com/shorts/OEZeBpUk8yc",
           "durationSec": 45,
-          "views": 1724,
+          "views": 1731,
           "likes": 6
         }
       ]
@@ -1500,13 +1516,13 @@
       "universityCount": 196,
       "status": "live",
       "statusLabel": "GA4 실측",
-      "source": "GA4 G-S9MYLSQM1V · 11/21~12/17",
-      "visitors": 37,
-      "pageviews": 119,
-      "periodLabel": "2026-11-21 ~ 2026-12-17 (KST)",
-      "latestDate": "12-17",
-      "pendingDate": "12-18",
-      "pendingNote": "12/18(당일)은 아직 집계가 진행 중이라 마지막 집계일(12/17)까지만 반영했습니다. 오늘 방문분은 다음 갱신에 반영됩니다.",
+      "source": "GA4 G-S9MYLSQM1V · 11/21~12/18",
+      "visitors": 38,
+      "pageviews": 120,
+      "periodLabel": "2026-11-21 ~ 2026-12-18 (KST)",
+      "latestDate": "12-18",
+      "pendingDate": "12-19",
+      "pendingNote": "12/19(당일)은 아직 집계가 진행 중이라 마지막 집계일(12/18)까지만 반영했습니다. 오늘 방문분은 다음 갱신에 반영됩니다.",
       "daily": [
         {
           "date": "11-21",
@@ -1637,13 +1653,18 @@
           "date": "12-16",
           "visitors": 4,
           "pageviews": 8
+        },
+        {
+          "date": "12-18",
+          "visitors": 1,
+          "pageviews": 1
         }
       ],
       "trafficSources": [
         {
           "name": "직접 방문(Direct)",
-          "users": 33,
-          "pageviews": 114,
+          "users": 34,
+          "pageviews": 115,
           "value": 96
         },
         {
@@ -1674,8 +1695,8 @@
       "topPages": [
         {
           "path": "/",
-          "users": 33,
-          "views": 46
+          "users": 34,
+          "views": 47
         },
         {
           "path": "/u/jbnu.html",
@@ -1991,12 +2012,12 @@
       "url": "https://www.youtube.com/@susihanip",
       "subscribers": 12,
       "subscribersStatus": "public",
-      "totalViews": 44955,
-      "likes": 48,
+      "totalViews": 45603,
+      "likes": 49,
       "videoCount": 71,
       "schedule": "매일 15:00 · 19:00 · 22:00 (하루 3편)",
-      "nextUp": "업로드 스케줄이 일시정지된 상태입니다 (12-16 20:39~ · 12-18 08:37 기준 새 영상 없음)",
-      "checkedAt": "2026-12-18T08:37:00+09:00",
+      "nextUp": "업로드 스케줄이 일시정지된 상태입니다 (12-16 20:39~ · 12-19 08:39 기준 새 영상 없음)",
+      "checkedAt": "2026-12-19T08:39:00+09:00",
       "viewsNote": "영상 페이지 '조회수' 실측값 기준.",
       "videos": [
         {
@@ -2007,7 +2028,7 @@
           "publishedLabel": "12월 16일 18:44",
           "url": "https://www.youtube.com/shorts/c0Nl3DZxLUA",
           "durationSec": 46,
-          "views": 26,
+          "views": 37,
           "likes": 0
         },
         {
@@ -2018,7 +2039,7 @@
           "publishedLabel": "12월 16일 14:49",
           "url": "https://www.youtube.com/shorts/l_khFcZbWCk",
           "durationSec": 47,
-          "views": 84,
+          "views": 101,
           "likes": 0
         },
         {
@@ -2029,7 +2050,7 @@
           "publishedLabel": "12월 15일 21:41",
           "url": "https://www.youtube.com/shorts/ljCdY-zM3Aw",
           "durationSec": 48,
-          "views": 1028,
+          "views": 1035,
           "likes": 1
         },
         {
@@ -2040,7 +2061,7 @@
           "publishedLabel": "12월 15일 18:49",
           "url": "https://www.youtube.com/shorts/e-dpwCIvmYQ",
           "durationSec": 48,
-          "views": 85,
+          "views": 98,
           "likes": 0
         },
         {
@@ -2051,7 +2072,7 @@
           "publishedLabel": "12월 15일 14:36",
           "url": "https://www.youtube.com/shorts/9KmZq_boZBk",
           "durationSec": 48,
-          "views": 66,
+          "views": 77,
           "likes": 0
         },
         {
@@ -2062,7 +2083,7 @@
           "publishedLabel": "12월 14일 21:48",
           "url": "https://www.youtube.com/shorts/mJhFc-oY5Yg",
           "durationSec": 47,
-          "views": 719,
+          "views": 724,
           "likes": 1
         },
         {
@@ -2073,7 +2094,7 @@
           "publishedLabel": "12월 14일 18:48",
           "url": "https://www.youtube.com/shorts/-nIY2kX3Cfo",
           "durationSec": 44,
-          "views": 212,
+          "views": 240,
           "likes": 0
         },
         {
@@ -2084,7 +2105,7 @@
           "publishedLabel": "12월 14일 14:41",
           "url": "https://www.youtube.com/shorts/8HNNE8ENmJE",
           "durationSec": 46,
-          "views": 328,
+          "views": 346,
           "likes": 0
         },
         {
@@ -2095,7 +2116,7 @@
           "publishedLabel": "12월 13일 21:45",
           "url": "https://www.youtube.com/shorts/vB6rlFlgZUA",
           "durationSec": 46,
-          "views": 250,
+          "views": 284,
           "likes": 0
         },
         {
@@ -2106,7 +2127,7 @@
           "publishedLabel": "12월 13일 18:39",
           "url": "https://www.youtube.com/shorts/4FUIQEfE9Hc",
           "durationSec": 47,
-          "views": 1058,
+          "views": 1088,
           "likes": 2
         },
         {
@@ -2117,7 +2138,7 @@
           "publishedLabel": "12월 13일 14:45",
           "url": "https://www.youtube.com/shorts/Ab8ObrEhpUg",
           "durationSec": 47,
-          "views": 245,
+          "views": 254,
           "likes": 0
         },
         {
@@ -2128,7 +2149,7 @@
           "publishedLabel": "12월 12일 21:40",
           "url": "https://www.youtube.com/shorts/qv4i9GX7fMY",
           "durationSec": 47,
-          "views": 220,
+          "views": 223,
           "likes": 1
         },
         {
@@ -2139,7 +2160,7 @@
           "publishedLabel": "12월 12일 18:41",
           "url": "https://www.youtube.com/shorts/LRtblwEgawo",
           "durationSec": 48,
-          "views": 222,
+          "views": 259,
           "likes": 0
         },
         {
@@ -2150,7 +2171,7 @@
           "publishedLabel": "12월 12일 14:40",
           "url": "https://www.youtube.com/shorts/5wYBV7ddts0",
           "durationSec": 45,
-          "views": 314,
+          "views": 327,
           "likes": 0
         },
         {
@@ -2161,8 +2182,8 @@
           "publishedLabel": "12월 11일 21:44",
           "url": "https://www.youtube.com/shorts/xcYXTHr-HOY",
           "durationSec": 48,
-          "views": 244,
-          "likes": 0
+          "views": 262,
+          "likes": 1
         },
         {
           "id": "rSmHI5NMc8E",
@@ -2172,7 +2193,7 @@
           "publishedLabel": "12월 11일 18:36",
           "url": "https://www.youtube.com/shorts/rSmHI5NMc8E",
           "durationSec": 48,
-          "views": 169,
+          "views": 172,
           "likes": 0
         },
         {
@@ -2183,7 +2204,7 @@
           "publishedLabel": "12월 11일 14:43",
           "url": "https://www.youtube.com/shorts/hyJPZFQxCuw",
           "durationSec": 48,
-          "views": 142,
+          "views": 153,
           "likes": 0
         },
         {
@@ -2205,7 +2226,7 @@
           "publishedLabel": "12월 10일 18:37",
           "url": "https://www.youtube.com/shorts/M1EhocUCmSg",
           "durationSec": 48,
-          "views": 145,
+          "views": 170,
           "likes": 0
         },
         {
@@ -2216,7 +2237,7 @@
           "publishedLabel": "12월 10일 14:51",
           "url": "https://www.youtube.com/shorts/vNbUgw5fDJk",
           "durationSec": 47,
-          "views": 187,
+          "views": 222,
           "likes": 1
         },
         {
@@ -2227,7 +2248,7 @@
           "publishedLabel": "12월 9일 21:46",
           "url": "https://www.youtube.com/shorts/rW434LU3PRo",
           "durationSec": 44,
-          "views": 257,
+          "views": 262,
           "likes": 0
         },
         {
@@ -2238,7 +2259,7 @@
           "publishedLabel": "12월 9일 18:42",
           "url": "https://www.youtube.com/shorts/rn-o7Hq7y8Q",
           "durationSec": 44,
-          "views": 1004,
+          "views": 1015,
           "likes": 1
         },
         {
@@ -2249,7 +2270,7 @@
           "publishedLabel": "12월 9일 14:49",
           "url": "https://www.youtube.com/shorts/v_DPtESXamc",
           "durationSec": 48,
-          "views": 420,
+          "views": 435,
           "likes": 1
         },
         {
@@ -2271,7 +2292,7 @@
           "publishedLabel": "12월 8일 18:56",
           "url": "https://www.youtube.com/shorts/vqKwsIlnq08",
           "durationSec": 48,
-          "views": 1176,
+          "views": 1201,
           "likes": 2
         },
         {
@@ -2282,7 +2303,7 @@
           "publishedLabel": "12월 8일 14:43",
           "url": "https://www.youtube.com/shorts/Mz2d1d0XkhY",
           "durationSec": 48,
-          "views": 1093,
+          "views": 1100,
           "likes": 1
         },
         {
@@ -2293,7 +2314,7 @@
           "publishedLabel": "12월 7일 21:51",
           "url": "https://www.youtube.com/shorts/t8xlFOI7pME",
           "durationSec": 48,
-          "views": 1035,
+          "views": 1040,
           "likes": 2
         },
         {
@@ -2315,7 +2336,7 @@
           "publishedLabel": "12월 7일 14:46",
           "url": "https://www.youtube.com/shorts/ZmRYIkS3bKA",
           "durationSec": 48,
-          "views": 1001,
+          "views": 1012,
           "likes": 0
         },
         {
@@ -2326,7 +2347,7 @@
           "publishedLabel": "12월 6일 21:50",
           "url": "https://www.youtube.com/shorts/COAFo9_TnSs",
           "durationSec": 48,
-          "views": 736,
+          "views": 740,
           "likes": 1
         },
         {
@@ -2337,7 +2358,7 @@
           "publishedLabel": "12월 6일 18:50",
           "url": "https://www.youtube.com/shorts/u7yArvOsyhU",
           "durationSec": 45,
-          "views": 1092,
+          "views": 1095,
           "likes": 0
         },
         {
@@ -2348,7 +2369,7 @@
           "publishedLabel": "12월 6일 14:48",
           "url": "https://www.youtube.com/shorts/rKZQ7rReDxI",
           "durationSec": 46,
-          "views": 1221,
+          "views": 1252,
           "likes": 2
         },
         {
@@ -2359,7 +2380,7 @@
           "publishedLabel": "12월 5일 22:03",
           "url": "https://www.youtube.com/shorts/Blx3ka5hnDw",
           "durationSec": 44,
-          "views": 1080,
+          "views": 1082,
           "likes": 2
         },
         {
@@ -2381,7 +2402,7 @@
           "publishedLabel": "12월 5일 14:51",
           "url": "https://www.youtube.com/shorts/NSgv2dxoNAE",
           "durationSec": 45,
-          "views": 226,
+          "views": 227,
           "likes": 0
         },
         {
@@ -2392,7 +2413,7 @@
           "publishedLabel": "12월 4일 21:53",
           "url": "https://www.youtube.com/shorts/4dv3AAlWnKE",
           "durationSec": 47,
-          "views": 359,
+          "views": 361,
           "likes": 1
         },
         {
@@ -2403,7 +2424,7 @@
           "publishedLabel": "12월 4일 18:52",
           "url": "https://www.youtube.com/shorts/4g4O7-a3obo",
           "durationSec": 46,
-          "views": 224,
+          "views": 225,
           "likes": 0
         },
         {
@@ -2414,7 +2435,7 @@
           "publishedLabel": "12월 4일 14:50",
           "url": "https://www.youtube.com/shorts/T3l-MwN2x9w",
           "durationSec": 46,
-          "views": 178,
+          "views": 184,
           "likes": 0
         },
         {
@@ -2425,7 +2446,7 @@
           "publishedLabel": "12월 3일 18:51",
           "url": "https://www.youtube.com/shorts/OA-U7drnL-A",
           "durationSec": 45,
-          "views": 245,
+          "views": 247,
           "likes": 0
         },
         {
@@ -2436,7 +2457,7 @@
           "publishedLabel": "12월 3일 14:59",
           "url": "https://www.youtube.com/shorts/mGRDDU2IT2U",
           "durationSec": 47,
-          "views": 1059,
+          "views": 1070,
           "likes": 0
         },
         {
@@ -2447,7 +2468,7 @@
           "publishedLabel": "12월 2일 18:52",
           "url": "https://www.youtube.com/shorts/b9jSQYZYrmI",
           "durationSec": 48,
-          "views": 247,
+          "views": 249,
           "likes": 0
         },
         {
@@ -2458,7 +2479,7 @@
           "publishedLabel": "12월 2일 14:48",
           "url": "https://www.youtube.com/shorts/szFTot7Wu8U",
           "durationSec": 47,
-          "views": 238,
+          "views": 242,
           "likes": 0
         },
         {
@@ -2469,7 +2490,7 @@
           "publishedLabel": "12월 1일 22:00",
           "url": "https://www.youtube.com/shorts/VBnw3I3TFTE",
           "durationSec": 47,
-          "views": 413,
+          "views": 418,
           "likes": 0
         },
         {
@@ -2480,7 +2501,7 @@
           "publishedLabel": "12월 1일 18:52",
           "url": "https://www.youtube.com/shorts/6mqjiqUmFWQ",
           "durationSec": 48,
-          "views": 337,
+          "views": 343,
           "likes": 1
         },
         {
@@ -2491,7 +2512,7 @@
           "publishedLabel": "12월 1일 14:59",
           "url": "https://www.youtube.com/shorts/J3MUwxI3BoU",
           "durationSec": 48,
-          "views": 117,
+          "views": 118,
           "likes": 0
         },
         {
@@ -2502,7 +2523,7 @@
           "publishedLabel": "11월 30일 18:59",
           "url": "https://www.youtube.com/shorts/kl_c46emjBk",
           "durationSec": 48,
-          "views": 1215,
+          "views": 1227,
           "likes": 2
         },
         {
@@ -2513,7 +2534,7 @@
           "publishedLabel": "11월 30일 14:59",
           "url": "https://www.youtube.com/shorts/vOei7bRtaKA",
           "durationSec": 48,
-          "views": 1027,
+          "views": 1030,
           "likes": 2
         },
         {
@@ -2524,7 +2545,7 @@
           "publishedLabel": "11월 29일 22:05",
           "url": "https://www.youtube.com/shorts/JE4DC32gx8I",
           "durationSec": 48,
-          "views": 1100,
+          "views": 1102,
           "likes": 4
         },
         {
@@ -2535,7 +2556,7 @@
           "publishedLabel": "11월 29일 18:53",
           "url": "https://www.youtube.com/shorts/OY6QtBn7nWc",
           "durationSec": 48,
-          "views": 825,
+          "views": 828,
           "likes": 1
         },
         {
@@ -2546,7 +2567,7 @@
           "publishedLabel": "11월 29일 14:47",
           "url": "https://www.youtube.com/shorts/uWGZRuULiss",
           "durationSec": 47,
-          "views": 1091,
+          "views": 1095,
           "likes": 1
         },
         {
@@ -2568,7 +2589,7 @@
           "publishedLabel": "11월 28일 19:01",
           "url": "https://www.youtube.com/shorts/K00kF8CfJ4w",
           "durationSec": 46,
-          "views": 396,
+          "views": 407,
           "likes": 0
         },
         {
@@ -2579,7 +2600,7 @@
           "publishedLabel": "11월 28일 14:54",
           "url": "https://www.youtube.com/shorts/vJJayhHF6xE",
           "durationSec": 48,
-          "views": 1188,
+          "views": 1190,
           "likes": 2
         },
         {
@@ -2590,7 +2611,7 @@
           "publishedLabel": "11월 27일 21:57",
           "url": "https://www.youtube.com/shorts/zpzBC4dohZs",
           "durationSec": 48,
-          "views": 1120,
+          "views": 1123,
           "likes": 1
         },
         {
@@ -2601,7 +2622,7 @@
           "publishedLabel": "11월 27일 18:52",
           "url": "https://www.youtube.com/shorts/Pk-mgje-D20",
           "durationSec": 45,
-          "views": 1050,
+          "views": 1052,
           "likes": 0
         },
         {
@@ -2612,7 +2633,7 @@
           "publishedLabel": "11월 27일 14:55",
           "url": "https://www.youtube.com/shorts/AUkmvXSnY3U",
           "durationSec": 45,
-          "views": 861,
+          "views": 877,
           "likes": 0
         },
         {
@@ -2645,7 +2666,7 @@
           "publishedLabel": "11월 26일 14:50",
           "url": "https://www.youtube.com/shorts/j1xehfc8jl4",
           "durationSec": 48,
-          "views": 399,
+          "views": 403,
           "likes": 0
         },
         {
@@ -2656,7 +2677,7 @@
           "publishedLabel": "11월 25일 21:50",
           "url": "https://www.youtube.com/shorts/tEpa2M5PHkA",
           "durationSec": 44,
-          "views": 616,
+          "views": 618,
           "likes": 0
         },
         {
@@ -2667,7 +2688,7 @@
           "publishedLabel": "11월 25일 18:49",
           "url": "https://www.youtube.com/shorts/C8MM9eq0g8s",
           "durationSec": 46,
-          "views": 482,
+          "views": 485,
           "likes": 0
         },
         {
@@ -2678,7 +2699,7 @@
           "publishedLabel": "11월 25일 14:58",
           "url": "https://www.youtube.com/shorts/T7tj53VuwWc",
           "durationSec": 48,
-          "views": 695,
+          "views": 710,
           "likes": 0
         },
         {
@@ -2689,7 +2710,7 @@
           "publishedLabel": "11월 24일 14:48",
           "url": "https://www.youtube.com/shorts/mSHLXTlS7Vo",
           "durationSec": 48,
-          "views": 1180,
+          "views": 1181,
           "likes": 1
         },
         {
@@ -2700,7 +2721,7 @@
           "publishedLabel": "11월 23일 19:01",
           "url": "https://www.youtube.com/shorts/SXTSdrCexI8",
           "durationSec": 47,
-          "views": 1527,
+          "views": 1544,
           "likes": 1
         },
         {
@@ -2711,7 +2732,7 @@
           "publishedLabel": "11월 23일 14:50",
           "url": "https://www.youtube.com/shorts/4a6kHNW7fcE",
           "durationSec": 48,
-          "views": 1216,
+          "views": 1218,
           "likes": 3
         },
         {
@@ -2722,7 +2743,7 @@
           "publishedLabel": "11월 22일 21:49",
           "url": "https://www.youtube.com/shorts/1xWdTQvFZVM",
           "durationSec": 47,
-          "views": 645,
+          "views": 681,
           "likes": 0
         },
         {
@@ -2733,7 +2754,7 @@
           "publishedLabel": "11월 22일 18:48",
           "url": "https://www.youtube.com/shorts/kwrdgImuvig",
           "durationSec": 47,
-          "views": 1296,
+          "views": 1301,
           "likes": 1
         },
         {
@@ -2744,7 +2765,7 @@
           "publishedLabel": "11월 22일 14:47",
           "url": "https://www.youtube.com/shorts/WOsYa0GiZWQ",
           "durationSec": 47,
-          "views": 1672,
+          "views": 1686,
           "likes": 3
         },
         {
@@ -2766,7 +2787,7 @@
           "publishedLabel": "11월 21일 20:16",
           "url": "https://www.youtube.com/shorts/4fSGGB82UaI",
           "durationSec": 45,
-          "views": 1420,
+          "views": 1421,
           "likes": 0
         },
         {
@@ -2777,7 +2798,7 @@
           "publishedLabel": "11월 21일 20:05",
           "url": "https://www.youtube.com/shorts/P_ImIXkuP4E",
           "durationSec": 47,
-          "views": 1470,
+          "views": 1472,
           "likes": 2
         }
       ]
